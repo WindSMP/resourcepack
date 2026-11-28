@@ -4,7 +4,7 @@
       "type": "bitmap",
       "file": "windsmp:font/scoreboard/gold_banner.png",
       "height": 13,
-      "ascent": 9,
+      "ascent": 10,
       "chars": [
         "\ue000"
       ]
