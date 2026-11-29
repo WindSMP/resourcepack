@@ -226,6 +226,16 @@
     "",
     ""
    ]
+  },
+  {
+   "type": "bitmap",
+   "file": "gol:items/wind_tools_3.png",
+   "height": 8,
+   "ascent": 0,
+   "chars": [
+    "",
+    ""
+   ]
   }
  ]
 }

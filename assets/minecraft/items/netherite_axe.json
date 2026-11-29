@@ -17,6 +17,35 @@
           "type": "minecraft:model",
           "model": "minecraft:item/netherite_axe"
         }
+      },
+      {
+        "threshold": 9202,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "windsmp:item/wind_gold_axe_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "windsmp:item/wind_gold_axe"
+          }
+        }
+      },
+      {
+        "threshold": 9203,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/netherite_axe"
+        }
       }
     ],
     "fallback": {
