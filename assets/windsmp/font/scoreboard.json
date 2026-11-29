@@ -11,6 +11,15 @@
     },
     {
       "type": "bitmap",
+      "file": "windsmp:font/scoreboard/gold_banner_luck.png",
+      "height": 19,
+      "ascent": 16,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
       "file": "windsmp:font/scoreboard/gold_ticket.png",
       "height": 7,
       "ascent": 7,
