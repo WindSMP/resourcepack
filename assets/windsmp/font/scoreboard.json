@@ -1,0 +1,30 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "windsmp:font/scoreboard/gold_banner.png",
+      "height": 13,
+      "ascent": 10,
+      "chars": [
+        "\ue000"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "windsmp:font/scoreboard/gold_ticket.png",
+      "height": 7,
+      "ascent": 7,
+      "chars": [
+        "\ue006"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        "\ue005": -2,
+        "\ue001": -133,
+        "\ue002": 0
+      }
+    }
+  ]
+}
