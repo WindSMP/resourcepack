@@ -17,6 +17,35 @@
           "type": "minecraft:model",
           "model": "minecraft:item/golden_axe"
         }
+      },
+      {
+        "threshold": 9210,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "windsmp:item/wind_gold_sell_axe_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "windsmp:item/wind_gold_sell_axe"
+          }
+        }
+      },
+      {
+        "threshold": 9211,
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_axe"
+        }
       }
     ],
     "fallback": {
