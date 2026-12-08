@@ -1529,28 +1529,27 @@ void main() {
     }
     else if (tooBig) color = vec4(0.0);
     }
-    // ---- Toast text at join: the "Downloading resource pack" toast splits its title when it is made, before this pack
-    // is loaded, so the blank lang keys come too late and the vanilla title can stay for a few seconds after the pack
-    // loaded. It is pure yellow (FFFF00) without shadow. The advancement toast headers, the only other toast text in that
-    // colour, start with the yellow formatting code (section sign + e: FFFF55) in our lang files. Toasts sit at the top
-    // right in slots of 32 GUI px; a toast is at most 230 wide with its text at +18, so the text starts at
-    // x >= right - 212 (further right while it slides in). Title lines start 7 and 19 px into a slot above a progress
-    // message, 12 and 24 without one (the second line only where the title wraps, as in German). A vertex is a glyph's
-    // top or bottom edge (the font atlas nudges v by +0.01 or -0.01 texel); glyphs reach from 0 to 8 px below their
-    // line's top (accented capitals from -3 to 9).
-    // The progress message (white) is not touched: white is everywhere in the GUI, and the game hides that toast as soon
-    // as a real download ends, before the pack is loaded.
+    // ---- Toast text at join (26.2+): SystemToast splits its title into lines when the toast is made. The download toast
+    // is made before this pack is loaded, so its vanilla title is baked in and stays up to 5 s after the pack loaded,
+    // when a cached pack loads before the game shows the toast and so misses the game's hide. Every other system toast and
+    // the advancement toast headers are made with this pack loaded and get the yellow formatting code (section sign + e:
+    // FFFF55) from our lang files; the baked title alone keeps pure yellow (FFFF00), drawn without shadow at x 18 of a
+    // toast at most 230 wide at the right edge (text from x >= right - 212, further right while sliding in). A toast's
+    // top is its slot index times its own height. Title lines start (in GUI px from the top of the screen):
+    //   slot 0: 12 (one line, no message), 12 and 24 (wrapped, e.g. German), 7 and 19 (above a progress message);
+    //   slot 1, when a toast left over from a quick rejoin takes slot 0: 44 (one line), 56 and 68 (wrapped).
+    // A vertex is a glyph's top or bottom edge (the font atlas nudges v by +0.01 or -0.01 texel); glyphs reach from 0
+    // to 8 px below their line's top (accented capitals from -3 to 9). White text (the progress message) is never
+    // touched: the game hides that toast as soon as a real download ends, before the pack is loaded.
     {
         vec2 tgs = ws_gui_size();
-        if (ivec4(round(Color * 255.0)) == ivec4(255, 255, 0, 255) && Position.x >= tgs.x - 212.0 && Position.x < tgs.x + 240.0) {
+        if (ivec4(round(Color * 255.0)) == ivec4(255, 255, 0, 255) && Position.x >= tgs.x - 212.0 && Position.x < tgs.x + 230.0) {
             bool top = fract(UV0.y * 256.0) < 0.5;
             bool hide = false;
             for (int g = 0; g < 2; g++) {
-                float lineTop = Position.y - (top ? (g == 0 ? 0.0 : -3.0) : (g == 0 ? 8.0 : 9.0));
-                float inSlot = lineTop - 32.0 * floor(lineTop / 32.0);
-                if (lineTop > 0.0 && lineTop < 160.0
-                        && (abs(inSlot - 7.0) < 0.05 || abs(inSlot - 12.0) < 0.05 || abs(inSlot - 19.0) < 0.05
-                            || abs(inSlot - 24.0) < 0.05)) hide = true;
+                float t = Position.y - (top ? (g == 0 ? 0.0 : -3.0) : (g == 0 ? 8.0 : 9.0));
+                hide = hide || abs(t - 7.0) < 0.05 || abs(t - 12.0) < 0.05 || abs(t - 19.0) < 0.05 || abs(t - 24.0) < 0.05
+                    || abs(t - 44.0) < 0.05 || abs(t - 56.0) < 0.05 || abs(t - 68.0) < 0.05;
             }
             if (hide) color = vec4(0.0);
         }
