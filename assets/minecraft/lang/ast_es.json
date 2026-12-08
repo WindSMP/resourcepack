@@ -4,5 +4,7 @@
  "download.pack.progress.bytes": "",
  "download.pack.failed": "",
  "multiplayer.unsecureserver.toast.title": "",
- "multiplayer.unsecureserver.toast": ""
+ "multiplayer.unsecureserver.toast": "",
+ "advancements.toast.task": "§e¡Fízose un avance!",
+ "advancements.toast.goal": "§e¡Algamóse una meta!"
 }

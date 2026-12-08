@@ -4,5 +4,7 @@
  "download.pack.progress.bytes": "",
  "download.pack.failed": "",
  "multiplayer.unsecureserver.toast.title": "",
- "multiplayer.unsecureserver.toast": ""
+ "multiplayer.unsecureserver.toast": "",
+ "advancements.toast.task": "§eಪ್ರಗತಿ ಮಾಡಲಾಗಿದೆ!",
+ "advancements.toast.goal": "§e\nಗುರಿ ತಲುಪಿದೆ!"
 }
