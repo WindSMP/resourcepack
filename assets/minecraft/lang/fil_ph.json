@@ -27,5 +27,5 @@
  "gui.friends.validation.already_incoming": "§eNagpadala na sa iyo ng hiling ng pagkakaibigan ni %s",
  "gui.friends.toast.generic_error": "§eMay nangyaring di-inaasahang error habang ina-update ang Listahan ng Kaibigan mo. Mangyaring subukan ulit mamaya.",
  "compliance.playtime.greaterThan24Hours": "§eMahigit 24 oras na ang paglalaro mo",
- "compliance.playtime.hours": "§eNaglalaro ka na nang %s oras"
+ "compliance.playtime.hours": "§eNaglalaro ka na nang %s§e oras"
 }

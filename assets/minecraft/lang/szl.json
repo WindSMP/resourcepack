@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eNie udało się wykonać tej czynności dotyczącej znajomego. Przyczyną mogą być ustawienia prywatności konta.",
  "gui.friends.error.unavailable.message": "§eUsługa listy znajomych jest chwilowo niedostępna. Sprawdź połączenie internetowe i spróbuj ponownie później.",
  "gui.friends.validation.cannot_add_self": "§eNiy śmiysz siebie posyłać zaproszyń do kamratōw",
- "gui.friends.validation.already_friend": "§eGrocz %s już je na Twojij liście kamratōw",
+ "gui.friends.validation.already_friend": "§eGrocz %s§e już je na Twojij liście kamratōw",
  "gui.friends.validation.already_outgoing": "§eJuż posłałeś zaproszynie do kamratōw groczowi %s",
- "gui.friends.validation.already_incoming": "§eGrocz %s już Ci posłoł zaproszynie do kamratōw",
+ "gui.friends.validation.already_incoming": "§eGrocz %s§e już Ci posłoł zaproszynie do kamratōw",
  "gui.friends.toast.generic_error": "§eWystąpił nieoczekiwany błąd podczas aktualizacji listy znajomych. Spróbuj ponownie później.",
  "compliance.playtime.greaterThan24Hours": "§eGrosz już cołko doba",
- "compliance.playtime.hours": "§eGrosz już ôd %s godzin"
+ "compliance.playtime.hours": "§eGrosz już ôd %s§e godzin"
 }

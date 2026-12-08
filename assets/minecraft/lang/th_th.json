@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eล้มเหลวในการดำเนินการเกี่ยวกับเพื่อนนี้ อาจเป็นเพราะการตั้งค่าความเป็นส่วนตัวของบัญชีคุณ",
  "gui.friends.error.unavailable.message": "§eบริการรายชื่อเพื่อนไม่พร้อมใช้งานในขณะนี้ โปรดตรวจสอบการเชื่อมต่อของคุณแล้วลองใหม่อีกครั้ง",
  "gui.friends.validation.cannot_add_self": "§eคุณไม่สามารถส่งคำขอเป็นเพื่อนกับตัวเอง",
- "gui.friends.validation.already_friend": "§e%s อยู่ในรายชื่อเพื่อนของคุณอยู่แล้ว",
- "gui.friends.validation.already_outgoing": "§eคุณได้ส่งคำขอเป็นเพื่อนกับ %s แล้ว",
- "gui.friends.validation.already_incoming": "§e%s ได้ส่งคำขอเป็นเพื่อนกับคุณแล้ว",
+ "gui.friends.validation.already_friend": "§e%s§e อยู่ในรายชื่อเพื่อนของคุณอยู่แล้ว",
+ "gui.friends.validation.already_outgoing": "§eคุณได้ส่งคำขอเป็นเพื่อนกับ %s§e แล้ว",
+ "gui.friends.validation.already_incoming": "§e%s§e ได้ส่งคำขอเป็นเพื่อนกับคุณแล้ว",
  "gui.friends.toast.generic_error": "§eเกิดข้อผิดพลาดที่ไม่คาดคิดขณะกำลังอัปเดตรายชื่อเพื่อนของคุณ โปรดลองใหม่อีกครั้งในภายหลัง",
  "compliance.playtime.greaterThan24Hours": "§eคุณได้เล่นเกมมานานเกิน 24 ชั่วโมงแล้ว",
- "compliance.playtime.hours": "§eคุณได้เล่นเกมมาเป็นเวลา %s ชั่วโมงแล้ว"
+ "compliance.playtime.hours": "§eคุณได้เล่นเกมมาเป็นเวลา %s§e ชั่วโมงแล้ว"
 }

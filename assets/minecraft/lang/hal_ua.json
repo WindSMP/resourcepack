@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eНе вийшло виповнити ту колєґівску дїю. То годно бути през настави приватности облїківки.",
  "gui.friends.error.unavailable.message": "§eСервіс списа колєґів зара не є приступний. Будь ласка, провірте ваше злученє а стрібуйте знова пізнїще.",
  "gui.friends.validation.cannot_add_self": "§eВи не годні відіслати запит до колєґованє самім себі",
- "gui.friends.validation.already_friend": "§e%s вже є в вашім списі колєґів",
+ "gui.friends.validation.already_friend": "§e%s§e вже є в вашім списі колєґів",
  "gui.friends.validation.already_outgoing": "§eВи вже відіслали запит до колєґованє до %s",
- "gui.friends.validation.already_incoming": "§e%s вже відіслав вам запит до колєґованє",
+ "gui.friends.validation.already_incoming": "§e%s§e вже відіслав вам запит до колєґованє",
  "gui.friends.toast.generic_error": "§eСтала сє нечекана хиба коли сє поновєв ваш спис колєґів. Будь ласка, стрібуйте знова пізнїще.",
  "compliance.playtime.greaterThan24Hours": "§eТи бавиш сє вже біше як 24 години",
- "compliance.playtime.hours": "§eТи бавиш сє вже %s годин"
+ "compliance.playtime.hours": "§eТи бавиш сє вже %s§e годин"
 }

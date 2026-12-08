@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eKhông thể thực hiện hành động bạn bè này. Có thể do cài đặt quyền riêng tư của tài khoản.",
  "gui.friends.error.unavailable.message": "§eDịch vụ danh sách bạn bè hiện không có sẵn. Hãy kiểm tra kết nối của bạn và thử lại sau.",
  "gui.friends.validation.cannot_add_self": "§eBạn không thể gửi yêu cầu kết bạn cho chính mình",
- "gui.friends.validation.already_friend": "§e%s đã ở trong danh sách bạn bè của bạn rồi",
- "gui.friends.validation.already_outgoing": "§eBạn đã gửi một yêu cầu kết bạn đến %s rồi",
- "gui.friends.validation.already_incoming": "§e%s đã gửi cho bạn một yêu cầu kết bạn rồi",
+ "gui.friends.validation.already_friend": "§e%s§e đã ở trong danh sách bạn bè của bạn rồi",
+ "gui.friends.validation.already_outgoing": "§eBạn đã gửi một yêu cầu kết bạn đến %s§e rồi",
+ "gui.friends.validation.already_incoming": "§e%s§e đã gửi cho bạn một yêu cầu kết bạn rồi",
  "gui.friends.toast.generic_error": "§eĐã xảy ra lỗi bất thường khi cập nhật danh sách bạn bè của bạn. Hãy thử lại sau.",
  "compliance.playtime.greaterThan24Hours": "§eBạn đã chơi hơn 24 giờ rồi",
- "compliance.playtime.hours": "§eBạn đã chơi được %s giờ"
+ "compliance.playtime.hours": "§eBạn đã chơi được %s§e giờ"
 }

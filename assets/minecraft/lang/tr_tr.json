@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eBu arkadaşlık isteği gönderme işlemi başarısız oldu. Bunun nedeni hesabın gizlilik ayarları olabilir.",
  "gui.friends.error.unavailable.message": "§eArkadaş Listesi hizmeti şu anda kullanılamıyor. Lütfen bağlantınızı kontrol edin ve daha sonra tekrar deneyin.",
  "gui.friends.validation.cannot_add_self": "§eKendine arkadaşlık isteği yollayamazsın",
- "gui.friends.validation.already_friend": "§e%s zaten Arkadaş Listende",
- "gui.friends.validation.already_outgoing": "§e%s için arkadaşlık isteği zaten gönderilmiş",
- "gui.friends.validation.already_incoming": "§e%s, sana arkadaşlık isteği göndermiş",
+ "gui.friends.validation.already_friend": "§e%s§e zaten Arkadaş Listende",
+ "gui.friends.validation.already_outgoing": "§e%s§e için arkadaşlık isteği zaten gönderilmiş",
+ "gui.friends.validation.already_incoming": "§e%s§e, sana arkadaşlık isteği göndermiş",
  "gui.friends.toast.generic_error": "§eArkadaş Listeni güncellerken beklenmedik bir hata ile karşılaşıldı. Lütfen sonra tekrar deneyin.",
  "compliance.playtime.greaterThan24Hours": "§e24 saati aşkın bir süredir oynuyorsunuz",
- "compliance.playtime.hours": "§e%s saattir oynuyorsunuz"
+ "compliance.playtime.hours": "§e%s§e saattir oynuyorsunuz"
 }

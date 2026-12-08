@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§e有作於友人而未成。蓋私隱置設之故。",
  "gui.friends.error.unavailable.message": "§e友簿之侍，今不可用。請驗網連，待後復試。",
  "gui.friends.validation.cannot_add_self": "§e不可求交於己身",
- "gui.friends.validation.already_friend": "§e%s既列於友簿矣",
- "gui.friends.validation.already_outgoing": "§e子既求交於%s矣",
- "gui.friends.validation.already_incoming": "§e%s既求與子交矣",
+ "gui.friends.validation.already_friend": "§e%s§e既列於友簿矣",
+ "gui.friends.validation.already_outgoing": "§e子既求交於%s§e矣",
+ "gui.friends.validation.already_incoming": "§e%s§e既求與子交矣",
  "gui.friends.toast.generic_error": "§e方新友簿而生謬不虞。俄請復試之。",
  "compliance.playtime.greaterThan24Hours": "§e子戲逾十二時辰矣",
- "compliance.playtime.hours": "§e子既戲%s小時矣"
+ "compliance.playtime.hours": "§e子既戲%s§e小時矣"
 }

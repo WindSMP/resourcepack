@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eMethu gwneud y gweithrediad ffrind yma. Gall bod oherwydd y gosodiadau preifatrwydd.",
  "gui.friends.error.unavailable.message": "§eNid yw gwasanaeth y Rhestr Ffrindiau ar gael ar hyn o bryd. Gwiriwch eich cysylltiad a cheisiwch eto yn nes ymlaen.",
  "gui.friends.validation.cannot_add_self": "§eNi allwch anfon cais i fod yn ffrind i chi eich hun",
- "gui.friends.validation.already_friend": "§eMae %s eisoes ar eich Rhestr Ffrindiau",
- "gui.friends.validation.already_outgoing": "§eRydych chi eisoes wedi anfon cais at %s i fod yn ffrind",
- "gui.friends.validation.already_incoming": "§eMae %s eisoes wedi anfon cais atoch i fod yn ffrind",
+ "gui.friends.validation.already_friend": "§eMae %s§e eisoes ar eich Rhestr Ffrindiau",
+ "gui.friends.validation.already_outgoing": "§eRydych chi eisoes wedi anfon cais at %s§e i fod yn ffrind",
+ "gui.friends.validation.already_incoming": "§eMae %s§e eisoes wedi anfon cais atoch i fod yn ffrind",
  "gui.friends.toast.generic_error": "§eDigwyddodd gwall annisgwyl wrth ddiweddaru eich Rhestr Ffrindiau. Ceisiwch eto yn nes ymlaen.",
  "compliance.playtime.greaterThan24Hours": "§eRydych wedi bod yn chwarae am fwy na 24 awr",
- "compliance.playtime.hours": "§eRydych wedi bod yn chwarae am %s awr"
+ "compliance.playtime.hours": "§eRydych wedi bod yn chwarae am %s§e awr"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eEzin izan da lagun-ekintza hau egitea. Kontuaren pribatasun-ezarpenengatik izan daiteke.",
  "gui.friends.error.unavailable.message": "§eLagun-Zerrendako zerbitzua eskuraezina dago. Zure interneteko konekzioa begiratu eta geroago berriro saiatu.",
  "gui.friends.validation.cannot_add_self": "§eEzin diozu zeure buruari laguntasun eskaera bat bidali",
- "gui.friends.validation.already_friend": "§e%s dagoeneko zure Lagun Zerrendan dago",
- "gui.friends.validation.already_outgoing": "§e%s-(r)i dagoeneko bidali diozu laguntasun eskaera bat",
- "gui.friends.validation.already_incoming": "§e%s-(e)k dagoeneko bidali dizu laguntasun eskaera bat.",
+ "gui.friends.validation.already_friend": "§e%s§e dagoeneko zure Lagun Zerrendan dago",
+ "gui.friends.validation.already_outgoing": "§e%s§e-(r)i dagoeneko bidali diozu laguntasun eskaera bat",
+ "gui.friends.validation.already_incoming": "§e%s§e-(e)k dagoeneko bidali dizu laguntasun eskaera bat.",
  "gui.friends.toast.generic_error": "§eBat-bateko arazoa egon da zure Lagun-Zerrenda eguneratzeko orduan. Saiatu berriro geroago.",
  "compliance.playtime.greaterThan24Hours": "§e24 ordu baino gehiago jokatu dituzu",
- "compliance.playtime.hours": "§e\"%s\" orduz jolastu duzu"
+ "compliance.playtime.hours": "§e\"%s§e\" orduz jolastu duzu"
 }

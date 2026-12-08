@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eНе ўдалося выканаць гэтае дзеянне з сябрам. Прычынай могуць быць налады прыватнасці ўліковага запісу.",
  "gui.friends.error.unavailable.message": "§eСэрвіс спіса сяброў зараз недаступны. Калі ласка, праверце інтэрнэт-злучэнне і паўтарыце спробу пазней.",
  "gui.friends.validation.cannot_add_self": "§eВы не можаце адправіць запыт у сябры самому сабе",
- "gui.friends.validation.already_friend": "§e%s ужо ў вашым спісе сяброў",
- "gui.friends.validation.already_outgoing": "§eЗапыт у сябры гульцу %s ужо адпраўлены",
- "gui.friends.validation.already_incoming": "§eГулец %s ужо адправіў вам запыт у сябры",
+ "gui.friends.validation.already_friend": "§e%s§e ужо ў вашым спісе сяброў",
+ "gui.friends.validation.already_outgoing": "§eЗапыт у сябры гульцу %s§e ужо адпраўлены",
+ "gui.friends.validation.already_incoming": "§eГулец %s§e ужо адправіў вам запыт у сябры",
  "gui.friends.toast.generic_error": "§eПадчас абнаўлення спіса сяброў адбылася нечаканая памылка. Калі ласка, паўтарыце спробу пазней.",
  "compliance.playtime.greaterThan24Hours": "§eВы гуляеце ўжо больш за 24 гадзіны",
- "compliance.playtime.hours": "§eВы гуляеце ўжо %s гадз."
+ "compliance.playtime.hours": "§eВы гуляеце ўжо %s§e гадз."
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eݢاݢل ملاکوکن تيندقن راکن اين. اين موڠکين دسببکن اوليه تتڤن ڤريۏاسي اکاٴون.",
  "gui.friends.error.unavailable.message": "§eڤرخدمتن سناراي راکن تيدق ترسديا بوات ماس اين. سيلا سيمق سامبوڠن اندا دان چوبا لاݢي کمودين.",
  "gui.friends.validation.cannot_add_self": "§eاندا تيدق بوليه مڠهانتر ڤرمينتاٴن راکن کڤد ديري اندا سنديري",
- "gui.friends.validation.already_friend": "§e%s سوده براد دالم سناراي راکن اندا",
+ "gui.friends.validation.already_friend": "§e%s§e سوده براد دالم سناراي راکن اندا",
  "gui.friends.validation.already_outgoing": "§eاندا سوده مڠهانتر ڤرمينتاٴن راکن کڤد %s",
- "gui.friends.validation.already_incoming": "§e%s سوده مڠهانتر ڤرمينتاٴن راکن کڤد اندا",
+ "gui.friends.validation.already_incoming": "§e%s§e سوده مڠهانتر ڤرمينتاٴن راکن کڤد اندا",
  "gui.friends.toast.generic_error": "§eسبواه رالت يڠ تيدق دجڠک تله برلاکو کتيک مڠمس کيني سناراي راکن اندا. سيلا چوبا لاݢي کمودين.",
  "compliance.playtime.greaterThan24Hours": "§eاندا تله برماٴين سلاما لبيه 24 جام",
- "compliance.playtime.hours": "§eاندا تله برماٴين سلاما %s جام"
+ "compliance.playtime.hours": "§eاندا تله برماٴين سلاما %s§e جام"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eΑπέτυχε η εκτέλεση αυτής της ενέργειας φιλίας. Μπορεί να οφείλεται στις ρυθμίσεις απορρήτου του λογαριασμού.",
  "gui.friends.error.unavailable.message": "§eΗ υπηρεσία Λίστας Φίλων είναι τώρα μη διαθέσιμη. Παρακαλώ έλεγξε τη σύνδεσή σου και δοκίμασε ξανά αργότερα.",
  "gui.friends.validation.cannot_add_self": "§eΔεν μπορείς να στείλεις αίτημα φιλίας στον εαυτό σου",
- "gui.friends.validation.already_friend": "§eΟ παίκτης %s είναι ήδη στη Λίστα Φίλων σου",
+ "gui.friends.validation.already_friend": "§eΟ παίκτης %s§e είναι ήδη στη Λίστα Φίλων σου",
  "gui.friends.validation.already_outgoing": "§eΈχεις ήδη στείλει ένα αίτημα φιλίας στον παίκτη %s",
- "gui.friends.validation.already_incoming": "§eΟ παίκτης %s σου έχει ήδη στείλει ένα αίτημα φιλίας",
+ "gui.friends.validation.already_incoming": "§eΟ παίκτης %s§e σου έχει ήδη στείλει ένα αίτημα φιλίας",
  "gui.friends.toast.generic_error": "§eΠροέκυψε ένα μη αναμενόμενο σφάλμα κατά την ενημέρωση της Λίστας Φίλων σου. Παρακαλώ δοκίμασε ξανά αργότερα.",
  "compliance.playtime.greaterThan24Hours": "§eΠαίζεις για πάνω από 24 ώρες",
- "compliance.playtime.hours": "§eΠαίζεις για %s ώρα/ώρες"
+ "compliance.playtime.hours": "§eΠαίζεις για %s§e ώρα/ώρες"
 }

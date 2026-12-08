@@ -24,8 +24,8 @@
  "gui.friends.validation.cannot_add_self": "§eNo puede tu envia un pedimiento de amistad con de tu mismo cuerpo",
  "gui.friends.validation.already_friend": "§eNa Lista de Amigo ya de tuyo si %s",
  "gui.friends.validation.already_outgoing": "§eYa envia ya tu un pedimiento de amistad para con %s",
- "gui.friends.validation.already_incoming": "§eYa envia ya contigo si %s un pedimiento de amistad",
+ "gui.friends.validation.already_incoming": "§eYa envia ya contigo si %s§e un pedimiento de amistad",
  "gui.friends.toast.generic_error": "§eTene ya ocurri error hende esperanzao mientras ta hace update con de tu Lista de Amigo. Favor proba otra vez luego.",
  "compliance.playtime.greaterThan24Hours": "§eMas de 24 hora ya tu ta juga",
- "compliance.playtime.hours": "§e%s hora ya tu ta juga"
+ "compliance.playtime.hours": "§e%s§e hora ya tu ta juga"
 }

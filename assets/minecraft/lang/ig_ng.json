@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eEnweghị ike ime omume enyi a. Ọ nwere ike ịbụ n'ihi ntọala nzuzo akaụntụ ahụ.",
  "gui.friends.error.unavailable.message": "§eỌrụ Ndepụta Ndị Enyi adịghị ugbu a. Biko lelee njikọ gị wee nwaa ọzọ mgbe e mesịrị.",
  "gui.friends.validation.cannot_add_self": "§eỊ nweghị ike izipu arịrịọ enyi nye onwe gị",
- "gui.friends.validation.already_friend": "§e%s nọworị na Ndepụta Ndị Enyi gị",
- "gui.friends.validation.already_outgoing": "§eỊ ezitela %s arịrịọ enyi",
- "gui.friends.validation.already_incoming": "§e%s ezitela gị arịrịọ enyi",
+ "gui.friends.validation.already_friend": "§e%s§e nọworị na Ndepụta Ndị Enyi gị",
+ "gui.friends.validation.already_outgoing": "§eỊ ezitela %s§e arịrịọ enyi",
+ "gui.friends.validation.already_incoming": "§e%s§e ezitela gị arịrịọ enyi",
  "gui.friends.toast.generic_error": "§eNjehie na-atụghị anya mere mgbe a na-emelite Ndepụta Ndị Enyi gị. Biko nwaa ọzọ mgbe e mesịrị.",
  "compliance.playtime.greaterThan24Hours": "§eIgwuola egwu ihe karịrị awa iri abụọ na anọ",
- "compliance.playtime.hours": "§eIgwuola egwu %s awa (s)"
+ "compliance.playtime.hours": "§eIgwuola egwu %s§e awa (s)"
 }

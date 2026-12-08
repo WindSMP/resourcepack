@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eIkki bar til at gera hesa atgerðina. Tað kann koma av trúnaðarstillingunum hjá kontuni.",
  "gui.friends.error.unavailable.message": "§eVinalistatænastan er ikki tøk í løtuni. Vinarliga kanna sambandið og royn aftur seinni.",
  "gui.friends.validation.cannot_add_self": "§eTú kanst ikki senda tær sjálvum/sjálvari eina vinarumbøn",
- "gui.friends.validation.already_friend": "§e%s er longu á vinalista tínum",
- "gui.friends.validation.already_outgoing": "§eTú hevur longu sent %s eina vinarumbøn",
- "gui.friends.validation.already_incoming": "§e%s hevur longu sent tær eina vinarumbøn",
+ "gui.friends.validation.already_friend": "§e%s§e er longu á vinalista tínum",
+ "gui.friends.validation.already_outgoing": "§eTú hevur longu sent %s§e eina vinarumbøn",
+ "gui.friends.validation.already_incoming": "§e%s§e hevur longu sent tær eina vinarumbøn",
  "gui.friends.toast.generic_error": "§eEin óvæntað villa kom fyri, meðan vinalistin hjá tær varð dagførdur. Vinarliga royn aftur seinni.",
  "compliance.playtime.greaterThan24Hours": "§eTú hevur spælt longri enn 24 tímar",
- "compliance.playtime.hours": "§eTú hevur spæl í %s tíma(r)"
+ "compliance.playtime.hours": "§eTú hevur spæl í %s§e tíma(r)"
 }

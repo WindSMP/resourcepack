@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eMokwapoloh kēmmān kichīwayaya inīn. Kanah panōk īpanpa kwēntah īīxpoliwtokāyōtlatekpānalis.",
  "gui.friends.error.unavailable.message": "§eAxweli tiktekiwia wānpohlistah nāman. Xikihitta momosēntililis īwān xikyehyēko teipan.",
  "gui.friends.validation.cannot_add_self": "§eAxweli timotītlani sē iknīyōtlahtlanilistli tahwā",
- "gui.friends.validation.already_friend": "§e%s itstokka īihtik mowānpohlistah",
+ "gui.friends.validation.already_friend": "§e%s§e itstokka īihtik mowānpohlistah",
  "gui.friends.validation.already_outgoing": "§eTiktītlanilihtokka sē iknīyōtlahtlanilistli %s",
- "gui.friends.validation.already_incoming": "§e%s mitstītlanilihtokka sē iknīyōtlahtlanilistli",
+ "gui.friends.validation.already_incoming": "§e%s§e mitstītlanilihtokka sē iknīyōtlahtlanilistli",
  "gui.friends.toast.generic_error": "§eMokwapoloh sē tlamantli kēmmān moyankwiliāyaya mowānpohlistah. Xikyehyēko teipan.",
  "compliance.playtime.greaterThan24Hours": "§eTimāwiltih īka achiyok keha 24 kāwitl",
- "compliance.playtime.hours": "§eTimāwiltih īka %s kāwitl"
+ "compliance.playtime.hours": "§eTimāwiltih īka %s§e kāwitl"
 }

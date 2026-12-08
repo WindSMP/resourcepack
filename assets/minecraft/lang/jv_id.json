@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eGagal nindakaké tindakan kekancan iki. Kuwi bisa uga disababaké déning setèlan privasi akun.",
  "gui.friends.error.unavailable.message": "§eLadènan Pratélan Kanca saiki ora sumadhiya. Tulung priksanen sambunganing kowé lan jajal manèh mengko.",
  "gui.friends.validation.cannot_add_self": "§eKowé ora kena ngirim jalukan kekancan marang awakmu dhéwé",
- "gui.friends.validation.already_friend": "§e%s wis ana ing Pratélan Kanca kowé",
+ "gui.friends.validation.already_friend": "§e%s§e wis ana ing Pratélan Kanca kowé",
  "gui.friends.validation.already_outgoing": "§eKowé wis ngirim jalukan kekancan marang %s",
- "gui.friends.validation.already_incoming": "§e%s wis ngirim kowé jalukan kekancan",
+ "gui.friends.validation.already_incoming": "§e%s§e wis ngirim kowé jalukan kekancan",
  "gui.friends.toast.generic_error": "§eAna galat kang ora dikarepaké nalika nganyaraké Pratélan Kanca kowé. Tulung nyobaa manèh mengko.",
  "compliance.playtime.greaterThan24Hours": "§eKowé wis adolanan luwih saka 24 jam",
- "compliance.playtime.hours": "§eKowé wis adolanan luwih saka %s jam"
+ "compliance.playtime.hours": "§eKowé wis adolanan luwih saka %s§e jam"
 }

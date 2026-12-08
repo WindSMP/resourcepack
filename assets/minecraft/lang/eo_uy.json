@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eLa ago pri amikoj malsukcesis. Eble tio okazis pro la agordoj de privateco de la konto.",
  "gui.friends.error.unavailable.message": "§eLa amikaro nun ne atingeblas. Bonvolu kontroli vian retkonekton kaj reprovi poste.",
  "gui.friends.validation.cannot_add_self": "§eOni ne povas sendi amikiĝpeton al si mem",
- "gui.friends.validation.already_friend": "§e%s jam estas en via amikaro",
+ "gui.friends.validation.already_friend": "§e%s§e jam estas en via amikaro",
  "gui.friends.validation.already_outgoing": "§eVi jam sendis amikiĝpeton al %s",
- "gui.friends.validation.already_incoming": "§e%s jam sendis al vi amikiĝpeton",
+ "gui.friends.validation.already_incoming": "§e%s§e jam sendis al vi amikiĝpeton",
  "gui.friends.toast.generic_error": "§eNeatendita eraro okazis dum aktualigado de via amikaro. Bonvolu reprovi poste.",
  "compliance.playtime.greaterThan24Hours": "§eVi ludis dum pli ol 24 horoj",
- "compliance.playtime.hours": "§eVi ludis dum %s horo(j)"
+ "compliance.playtime.hours": "§eVi ludis dum %s§e horo(j)"
 }

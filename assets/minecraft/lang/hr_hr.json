@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§ePrijateljska radnja nije se uspjela izvršiti. Moguće je da je to zbog postavki privatnosti računa.",
  "gui.friends.error.unavailable.message": "§eUsluga popisa prijatelja trenutačno je nedostupna. Molimo provjerite mrežnu vezu i pokušajte ponovno kasnije.",
  "gui.friends.validation.cannot_add_self": "§eNe možete poslati zahtjev za prijateljstvo samome sebi",
- "gui.friends.validation.already_friend": "§eIgrač %s već je na tvom popisu prijatelja",
+ "gui.friends.validation.already_friend": "§eIgrač %s§e već je na tvom popisu prijatelja",
  "gui.friends.validation.already_outgoing": "§eVeć si poslao/la zahtjev za prijateljstvo igraču %s",
- "gui.friends.validation.already_incoming": "§eIgrač %s već ti je poslao zahtjev za prijateljstvo",
+ "gui.friends.validation.already_incoming": "§eIgrač %s§e već ti je poslao zahtjev za prijateljstvo",
  "gui.friends.toast.generic_error": "§eDošlo je do neočekivane pogreške pri osvježavanju popisa prijatelja. Molimo pokušajte kasnije.",
  "compliance.playtime.greaterThan24Hours": "§eIgrate više od 24 sata",
- "compliance.playtime.hours": "§eIgrate %s sat(i)"
+ "compliance.playtime.hours": "§eIgrate %s§e sat(i)"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eНе вышло выполнить дѣйствіе съ другомъ. Возможно, сіе связано съ настройками конфиденціальности учётной записи.",
  "gui.friends.error.unavailable.message": "§eСписокъ друзей недоступенъ. Провѣрьте подключеніе къ сѣти и повторите попытку позже.",
  "gui.friends.validation.cannot_add_self": "§eНевозможно отправить запросъ въ друзья самому себѣ",
- "gui.friends.validation.already_friend": "§e%s уже въ вашемъ спискѣ друзей",
+ "gui.friends.validation.already_friend": "§e%s§e уже въ вашемъ спискѣ друзей",
  "gui.friends.validation.already_outgoing": "§eВы уже отправили запросъ въ друзья %s",
- "gui.friends.validation.already_incoming": "§e%s уже отправилъ вамъ запросъ въ друзья",
+ "gui.friends.validation.already_incoming": "§e%s§e уже отправилъ вамъ запросъ въ друзья",
  "gui.friends.toast.generic_error": "§eПри обновленіи списка друзей произошла непредвидѣнная ошибка. Повторите попытку позже.",
  "compliance.playtime.greaterThan24Hours": "§eВы играете уже болѣе 24 часовъ",
- "compliance.playtime.hours": "§eВы играете на протяженіи %s часа(овъ)"
+ "compliance.playtime.hours": "§eВы играете на протяженіи %s§e часа(овъ)"
 }

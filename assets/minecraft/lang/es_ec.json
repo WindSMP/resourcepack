@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eError al realizar esta acción. Puede deberse a los ajustes de privacidad de la cuenta.",
  "gui.friends.error.unavailable.message": "§eEl servicio de lista de amigos no está disponible actualmente. Revisa tu conexión e inténtalo más tarde.",
  "gui.friends.validation.cannot_add_self": "§eNo puedes enviarte una solicitud de amistad a ti mismo",
- "gui.friends.validation.already_friend": "§e%s ya está en tu lista de amigos",
+ "gui.friends.validation.already_friend": "§e%s§e ya está en tu lista de amigos",
  "gui.friends.validation.already_outgoing": "§eYa le has enviado una solicitud de amistad a %s",
- "gui.friends.validation.already_incoming": "§e%s te ha enviado una solicitud de amistad",
+ "gui.friends.validation.already_incoming": "§e%s§e te ha enviado una solicitud de amistad",
  "gui.friends.toast.generic_error": "§eError inesperado al actualizar tu lista de amigos. Inténtalo más tarde.",
  "compliance.playtime.greaterThan24Hours": "§eHas jugado por más de 24 horas",
- "compliance.playtime.hours": "§eLlevas jugando %s hora(s)"
+ "compliance.playtime.hours": "§eLlevas jugando %s§e hora(s)"
 }

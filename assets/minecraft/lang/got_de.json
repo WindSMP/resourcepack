@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§e𐌽𐌹 𐌼𐌰𐌷𐍄𐌰 𐌸𐌰𐍄𐌰 𐍄𐌰𐌿𐌹 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴 𐍄𐌰𐌿𐌾𐌰𐌽. 𐌼𐌰𐌲 𐍅𐌹𐍃𐌰𐌽 𐌹𐌽 𐍃𐌰𐍄𐌴𐌹𐌽𐍉 𐍃𐌿𐌽𐌳𐍂𐌰𐌻𐌴𐌹𐌺𐌴𐌹𐌽𐍃 𐌸𐌹𐌶𐍉𐍃 𐍂𐌰𐌷𐌽𐌴𐌹𐌽𐍃.",
  "gui.friends.error.unavailable.message": "§e𐍃𐌺𐌰𐌻𐌺𐌹𐌽𐌰𐍃𐍃𐌿𐍃 𐌰𐌽𐌰𐌼𐌴𐌻𐌴𐌹𐌽𐌰𐌹𐍃 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴 𐌽𐌹𐍃𐍄. 𐌱𐌹𐌳𐌾𐌰𐌼 𐌸𐌿𐌺, 𐍃𐌰𐌹 𐌲𐌰𐍅𐌹𐍃𐍃 𐌸𐌴𐌹𐌽𐌰 𐌾𐌰𐌷 𐍃𐍉𐌺𐌴𐌹 𐌰𐍆𐍄𐍂𐌰.",
  "gui.friends.validation.cannot_add_self": "§e𐌽𐌹 𐌼𐌰𐌲𐍄 𐌹𐌽𐍃𐌰𐌽𐌳𐌾𐌰𐌽 𐌳𐌿 𐌸𐌿𐍃 𐍃𐌹𐌻𐌱𐌹𐌽 𐌱𐌹𐌳𐌰 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴",
- "gui.friends.validation.already_friend": "§e%s 𐌾𐌿𐌸𐌰𐌽 𐌹𐍃𐍄 𐌰𐌽𐌰 𐌰𐌽𐌰𐌼𐌴𐌻𐌴𐌹𐌽𐌰𐌹 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴 𐌸𐌴𐌹𐌽𐌰",
+ "gui.friends.validation.already_friend": "§e%s§e 𐌾𐌿𐌸𐌰𐌽 𐌹𐍃𐍄 𐌰𐌽𐌰 𐌰𐌽𐌰𐌼𐌴𐌻𐌴𐌹𐌽𐌰𐌹 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴 𐌸𐌴𐌹𐌽𐌰",
  "gui.friends.validation.already_outgoing": "§e𐌾𐌿𐌸𐌰𐌽 𐌹𐌽𐍃𐌰𐌽𐌳𐌹𐌳𐌴𐍃 𐌱𐌹𐌳𐌰 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴 𐌳𐌿 %s",
- "gui.friends.validation.already_incoming": "§e𐌾𐌿𐌸𐌰𐌽 %s 𐌹𐌽𐍃𐌰𐌽𐌳𐌹𐌳𐌰 𐌳𐌿 𐌸𐌿𐍃 𐌱𐌹𐌳𐌰 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴",
+ "gui.friends.validation.already_incoming": "§e𐌾𐌿𐌸𐌰𐌽 %s§e 𐌹𐌽𐍃𐌰𐌽𐌳𐌹𐌳𐌰 𐌳𐌿 𐌸𐌿𐍃 𐌱𐌹𐌳𐌰 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴",
  "gui.friends.toast.generic_error": "§e𐌿𐌽𐍅𐌴𐌽𐌹𐌳𐌰 𐌰𐌹𐍂𐌶𐌴𐌹 𐍅𐌰𐍂𐌸 𐌰𐌽𐌰𐌽𐌹𐌿𐌾𐌰𐌽𐌳𐍃 𐌰𐌽𐌰𐌼𐌴𐌻𐌴𐌹𐌽 𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴 𐌸𐌴𐌹𐌽𐌰. 𐌱𐌹𐌳𐌾𐌰𐌼 𐌸𐌿𐌺, 𐌱𐌹𐌸𐌴 𐍃𐍉𐌺𐌴𐌹 𐌰𐍆𐍄𐍂𐌰.",
  "compliance.playtime.greaterThan24Hours": "§e𐌼𐌰𐌹𐍃 𐌸𐌰𐌿 ·𐌺𐌳· 𐍈𐌴𐌹𐌻𐍉𐍃 𐌲𐌰𐍃𐍀𐌹𐌻𐍉𐌳𐌴𐍃",
- "compliance.playtime.hours": "§e%s 𐍈𐌴𐌹𐌻𐌰/𐍈𐌴𐌹𐌻𐍉𐍃 𐌲𐌰𐍃𐍀𐌹𐌻𐍉𐌳𐌴𐍃"
+ "compliance.playtime.hours": "§e%s§e 𐍈𐌴𐌹𐌻𐌰/𐍈𐌴𐌹𐌻𐍉𐍃 𐌲𐌰𐍃𐍀𐌹𐌻𐍉𐌳𐌴𐍃"
 }

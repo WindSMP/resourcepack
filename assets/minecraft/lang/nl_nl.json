@@ -10,7 +10,7 @@
  "narrator.toast.disabled": "§eVerteller uitgeschakeld",
  "narrator.toast.enabled": "§eVerteller ingeschakeld",
  "resourcePack.load_fail": "§eHerladen van bronpakket mislukt",
- "selectWorld.edit.backupCreated": "§eBack-up gemaakt van '%s'",
+ "selectWorld.edit.backupCreated": "§eBack-up gemaakt van '%s§e'",
  "selectWorld.edit.backupFailed": "§eBack-up maken mislukt",
  "selectWorld.access_failure": "§eWereld bezoeken mislukt",
  "selectWorld.delete_failure": "§eWereld verwijderen mislukt",
@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eDeze vriendenactie uitvoeren mislukte. Dat kan door de privacyinstellingen van het account.",
  "gui.friends.error.unavailable.message": "§eDe vriedenlijstdienst is nu niet beschikbaar. Controleer je internetverbinding en probeer het later opnieuw.",
  "gui.friends.validation.cannot_add_self": "§eJe kunt geen vriendschapsverzoek naar jezelf sturen",
- "gui.friends.validation.already_friend": "§e%s staat al op je vriendenlijst",
- "gui.friends.validation.already_outgoing": "§eJe hebt %s al een vriendschapsverzoek gestuurd",
- "gui.friends.validation.already_incoming": "§e%s heeft jou al een vriendschapsverzoek gestuurd",
+ "gui.friends.validation.already_friend": "§e%s§e staat al op je vriendenlijst",
+ "gui.friends.validation.already_outgoing": "§eJe hebt %s§e al een vriendschapsverzoek gestuurd",
+ "gui.friends.validation.already_incoming": "§e%s§e heeft jou al een vriendschapsverzoek gestuurd",
  "gui.friends.toast.generic_error": "§eEen onverwachte fout trad op tijdens het bijwerken van je vriendenlijst. Probeer het later opnieuw.",
  "compliance.playtime.greaterThan24Hours": "§eJe speelt al langer dan 24 uur",
- "compliance.playtime.hours": "§eJe speelt al %s uur"
+ "compliance.playtime.hours": "§eJe speelt al %s§e uur"
 }

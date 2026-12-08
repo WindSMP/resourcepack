@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eÉchec de l'action. Cela peut être dû aux paramètres de confidentialité du compte.",
  "gui.friends.error.unavailable.message": "§eLe service de liste d'amis est actuellement indisponible. Veuillez vérifier votre connexion Internet et réessayez plus tard.",
  "gui.friends.validation.cannot_add_self": "§eVous ne pouvez pas vous envoyer de demande d'ami",
- "gui.friends.validation.already_friend": "§e%s est déjà dans votre liste d'amis",
+ "gui.friends.validation.already_friend": "§e%s§e est déjà dans votre liste d'amis",
  "gui.friends.validation.already_outgoing": "§eVous avez déjà envoyé une demande d'ami à %s",
- "gui.friends.validation.already_incoming": "§e%s vous a déjà envoyé une demande d'ami",
+ "gui.friends.validation.already_incoming": "§e%s§e vous a déjà envoyé une demande d'ami",
  "gui.friends.toast.generic_error": "§eUne erreur inattendue s'est produite lors de la mise à jour de votre liste d'amis. Veuillez réessayer plus tard.",
  "compliance.playtime.greaterThan24Hours": "§eVous jouez depuis plus de 24 heures",
- "compliance.playtime.hours": "§eVous jouez depuis %s heure(s)"
+ "compliance.playtime.hours": "§eVous jouez depuis %s§e heure(s)"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eFailed to perform this friend action. It may be due to the account's privacy settings.",
  "gui.friends.error.unavailable.message": "§eThe Friends List service is currently unavailable. Please check your connection and try again later.",
  "gui.friends.validation.cannot_add_self": "§eDu kann ’kje senda vìnespurnad åt dér sjølvom",
- "gui.friends.validation.already_friend": "§e%s er alt i vìnelistonne dinne",
+ "gui.friends.validation.already_friend": "§e%s§e er alt i vìnelistonne dinne",
  "gui.friends.validation.already_outgoing": "§eDu heve alt sendt vìnespurnad åt %s",
- "gui.friends.validation.already_incoming": "§e%s heve alt sendt deg vìnespurnad",
+ "gui.friends.validation.already_incoming": "§e%s§e heve alt sendt deg vìnespurnad",
  "gui.friends.toast.generic_error": "§eEit uventat lyte ovrade seg medan du etterførde vìnelistȧ di. Freista å nyo seinare.",
  "compliance.playtime.greaterThan24Hours": "§eDu heve spelat i meir en 24 timar",
- "compliance.playtime.hours": "§eDu heve spelat i %s time/-ar"
+ "compliance.playtime.hours": "§eDu heve spelat i %s§e time/-ar"
 }

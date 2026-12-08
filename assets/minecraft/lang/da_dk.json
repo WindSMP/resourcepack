@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eKunne ikke udføre denne vennehandling. Det kan skyldes kontoens privatlivsindstillinger.",
  "gui.friends.error.unavailable.message": "§eVenneliste-tjenesten er i øjeblikket utilgængelig. Tjen venligst din forbindelse, og prøv igen senere.",
  "gui.friends.validation.cannot_add_self": "§eDu kan ikke sende en venneanmodning til dig selv",
- "gui.friends.validation.already_friend": "§e%s er allerede på din venneliste",
+ "gui.friends.validation.already_friend": "§e%s§e er allerede på din venneliste",
  "gui.friends.validation.already_outgoing": "§eDu har allerede sendt en venneanmodning til %s",
- "gui.friends.validation.already_incoming": "§e%s har allerede sendt dig en venneanmodning",
+ "gui.friends.validation.already_incoming": "§e%s§e har allerede sendt dig en venneanmodning",
  "gui.friends.toast.generic_error": "§eDer opstod en uventet fejl under opdateringen af din venneliste. Prøv venligst igen senere.",
  "compliance.playtime.greaterThan24Hours": "§eDu har spillet i mere end 24 timer",
- "compliance.playtime.hours": "§eDu har spillet i %s time(r)"
+ "compliance.playtime.hours": "§eDu har spillet i %s§e time(r)"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eFreundschaftsaktion fehlgeschlagen. Dies könnte an den Datenschutzeinstellungen des Kontos liegen.",
  "gui.friends.error.unavailable.message": "§eDer Dienst hinter der Freundesliste ist gerade nicht erreichbar. Bitte überprüfe deine Verbindung und versuche es später erneut.",
  "gui.friends.validation.cannot_add_self": "§eDu kannst dir selbst keine Freundschaftsanfrage senden",
- "gui.friends.validation.already_friend": "§e%s ist bereits mit dir befreundet",
- "gui.friends.validation.already_outgoing": "§eDu hast %s bereits eine Freundschaftsanfrage gesendet",
- "gui.friends.validation.already_incoming": "§e%s hat dir bereits eine Freundschaftsanfrage gesendet",
+ "gui.friends.validation.already_friend": "§e%s§e ist bereits mit dir befreundet",
+ "gui.friends.validation.already_outgoing": "§eDu hast %s§e bereits eine Freundschaftsanfrage gesendet",
+ "gui.friends.validation.already_incoming": "§e%s§e hat dir bereits eine Freundschaftsanfrage gesendet",
  "gui.friends.toast.generic_error": "§eBeim Aktualisieren deiner Freundesliste ist ein unerwarteter Fehler aufgetreten. Bitte versuche es später erneut.",
  "compliance.playtime.greaterThan24Hours": "§eDu spuist grod scho seid mea als 24 Stund'n",
- "compliance.playtime.hours": "§eDu spuist foi seid %s stund'(n)"
+ "compliance.playtime.hours": "§eDu spuist foi seid %s§e stund'(n)"
 }

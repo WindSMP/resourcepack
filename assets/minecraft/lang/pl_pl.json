@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eNie udało się wykonać tej czynności dotyczącej znajomego. Przyczyną mogą być ustawienia prywatności konta.",
  "gui.friends.error.unavailable.message": "§eUsługa listy znajomych jest chwilowo niedostępna. Sprawdź połączenie internetowe i spróbuj ponownie później.",
  "gui.friends.validation.cannot_add_self": "§eNie możesz wysłać zaproszenia do listy znajomych do siebie",
- "gui.friends.validation.already_friend": "§e%s jest już na liście Twoich znajomych",
+ "gui.friends.validation.already_friend": "§e%s§e jest już na liście Twoich znajomych",
  "gui.friends.validation.already_outgoing": "§eWysłano już zaproszenie do listy znajomych do gracza %s",
- "gui.friends.validation.already_incoming": "§eGracz %s wysłał już Ci zaproszenie do listy znajomych",
+ "gui.friends.validation.already_incoming": "§eGracz %s§e wysłał już Ci zaproszenie do listy znajomych",
  "gui.friends.toast.generic_error": "§eWystąpił nieoczekiwany błąd podczas aktualizacji listy znajomych. Spróbuj ponownie później.",
  "compliance.playtime.greaterThan24Hours": "§eGrasz już od ponad doby",
- "compliance.playtime.hours": "§eGrasz już od %s godz."
+ "compliance.playtime.hours": "§eGrasz już od %s§e godz."
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eشکست در انجام اين عمل. ممکن است اين مورد بخاطر تنظيمات حريم خصوصی حساب رخ داده باشد.",
  "gui.friends.error.unavailable.message": "§eسرويس ليست دوستان درحال حاضر دردسترس نيست. لطفا اتصال خود را بررسی و بعدا دوباره تلاش کنيد.",
  "gui.friends.validation.cannot_add_self": "§eبرادر... نميتونی درخواست دوستی به خودت بدی",
- "gui.friends.validation.already_friend": "§e%s از قبل در ليست درخواست دوستی شما هست",
- "gui.friends.validation.already_outgoing": "§eشما از قبل يک درخواست دوستی به %s ارسال کرده‌ايد",
- "gui.friends.validation.already_incoming": "§e%s از قبل برای شما درخواست دوستی ارسال کرده",
+ "gui.friends.validation.already_friend": "§e%s§e از قبل در ليست درخواست دوستی شما هست",
+ "gui.friends.validation.already_outgoing": "§eشما از قبل يک درخواست دوستی به %s§e ارسال کرده‌ايد",
+ "gui.friends.validation.already_incoming": "§e%s§e از قبل برای شما درخواست دوستی ارسال کرده",
  "gui.friends.toast.generic_error": "§eيک خطای غيرمنتظره رخ داد در حين بروزرسانی ليست دوستان خود. لطفا دوباره بعدا تلاش کنيد.",
  "compliance.playtime.greaterThan24Hours": "§eشما درحال بازی کردن برای بيش از 24 ساعت هستيد",
- "compliance.playtime.hours": "§eشما درحال بازی کردن برای بيش از %s ساعت می‌باشيد"
+ "compliance.playtime.hours": "§eشما درحال بازی کردن برای بيش از %s§e ساعت می‌باشيد"
 }

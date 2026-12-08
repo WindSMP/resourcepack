@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eL-azzjoni tal-ħbiberija falliet. Jista' jkun minħabba l-għażliet tal-privatezza tal-kont.",
  "gui.friends.error.unavailable.message": "§eIs-servizz tal-Lista tal-Ħbieb mhux disponibbli bħalissa. Ara li qbadt mal-internet u erġa' pprova.",
  "gui.friends.validation.cannot_add_self": "§eMa tistax tibgħat rikjesta ta' ħbiberija lilek innifsek",
- "gui.friends.validation.already_friend": "§e%s ġa qiegħdin fil-Lista tal-Ħbiberija",
+ "gui.friends.validation.already_friend": "§e%s§e ġa qiegħdin fil-Lista tal-Ħbiberija",
  "gui.friends.validation.already_outgoing": "§eĠa bgħatt rikjesta ta' ħbiberija lil %s",
- "gui.friends.validation.already_incoming": "§e%s ġa bgħatulek rikjesta ta' ħbiberija",
+ "gui.friends.validation.already_incoming": "§e%s§e ġa bgħatulek rikjesta ta' ħbiberija",
  "gui.friends.toast.generic_error": "§eŻball mhux mistenni seħħ fl-aġġornar tal-Lista tal-Ħbieb. Erġa' pprova iktar tard.",
  "compliance.playtime.greaterThan24Hours": "§eIlek tilgħab għal aktar minn 24 siegħa",
- "compliance.playtime.hours": "§eIlek tilgħab għal %s siegħa(t)"
+ "compliance.playtime.hours": "§eIlek tilgħab għal %s§e siegħa(t)"
 }

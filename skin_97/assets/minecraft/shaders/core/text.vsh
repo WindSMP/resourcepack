@@ -1538,7 +1538,13 @@ void main() {
     // toast at most 230 wide at the right edge (text from x >= right - 212, further right while sliding in). A toast's
     // top is its slot index times its own height. Title lines start (in GUI px from the top of the screen):
     //   slot 0: 12 (one line, no message), 12 and 24 (wrapped, e.g. German), 7 and 19 (above a progress message);
-    //   slot 1, when a toast left over from a quick rejoin takes slot 0: 44 (one line), 56 and 68 (wrapped).
+    //   slot 1, when a toast left over from a quick rejoin takes slot 0: 44 (one line), 56 and 68 (wrapped), 39 (above a
+    //   progress message). Not covered: a toast behind a 44 px leftover (76), because a 76 line would also hit the top
+    //   edge of the highlighted suggestion in the command block screen (its rows start at y 73).
+    // Values inserted into our titles (%s, e.g. a player name) are separate components drawn in the base colour, so they
+    // are pure yellow too and hidden. Known overlap: the highlighted chat command suggestion is pure yellow as well (its
+    // shadow is a separate quad and GUI glyphs are flat, so nothing marks it per vertex). Its rows start at
+    // gui height - 13 - 12 k (k = 1..10), so it vanishes only near the right edge at GUI heights of 201 or less.
     // A vertex is a glyph's top or bottom edge (the font atlas nudges v by +0.01 or -0.01 texel); glyphs reach from 0
     // to 8 px below their line's top (accented capitals from -3 to 9). White text (the progress message) is never
     // touched: the game hides that toast as soon as a real download ends, before the pack is loaded.
@@ -1550,7 +1556,7 @@ void main() {
             for (int g = 0; g < 2; g++) {
                 float t = Position.y - (top ? (g == 0 ? 0.0 : -3.0) : (g == 0 ? 8.0 : 9.0));
                 hide = hide || abs(t - 7.0) < 0.05 || abs(t - 12.0) < 0.05 || abs(t - 19.0) < 0.05 || abs(t - 24.0) < 0.05
-                    || abs(t - 44.0) < 0.05 || abs(t - 56.0) < 0.05 || abs(t - 68.0) < 0.05;
+                    || abs(t - 39.0) < 0.05 || abs(t - 44.0) < 0.05 || abs(t - 56.0) < 0.05 || abs(t - 68.0) < 0.05;
             }
             if (hide) color = vec4(0.0);
         }

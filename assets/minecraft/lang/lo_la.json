@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eFailed to perform this friend action. It may be due to the account's privacy settings.",
  "gui.friends.error.unavailable.message": "§eThe Friends List service is currently unavailable. Please check your connection and try again later.",
  "gui.friends.validation.cannot_add_self": "§eYou cannot send a friend request to yourself",
- "gui.friends.validation.already_friend": "§e%s is already on your Friends List",
+ "gui.friends.validation.already_friend": "§e%s§e is already on your Friends List",
  "gui.friends.validation.already_outgoing": "§eYou've already sent a friend request to %s",
- "gui.friends.validation.already_incoming": "§e%s has already sent you a friend request",
+ "gui.friends.validation.already_incoming": "§e%s§e has already sent you a friend request",
  "gui.friends.toast.generic_error": "§eAn unexpected error occurred while updating your Friends List. Please try again later.",
  "compliance.playtime.greaterThan24Hours": "§eເຈົ້າໄດ້ຫຼິ້ນເກມກາຍ 24 ຊົ່ວໂມງແລ້ວ",
- "compliance.playtime.hours": "§eເຈົ້າໄດ້ຫຼິ້ນເກມເປັນເວລາ %s ຊົ່ວໂມງແລ້ວ"
+ "compliance.playtime.hours": "§eເຈົ້າໄດ້ຫຼິ້ນເກມເປັນເວລາ %s§e ຊົ່ວໂມງແລ້ວ"
 }

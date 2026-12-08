@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eHaec actio effici non potuit. Fortasse propter optiones secreta licentiae sit.",
  "gui.friends.error.unavailable.message": "§eIndex amicorum nunc indisponibilis est. Inspice conexum tuum et deinde iterum conare.",
  "gui.friends.validation.cannot_add_self": "§ePetitionem amici tibi mittere non potes",
- "gui.friends.validation.already_friend": "§e%s in indice amicorum tuo iam est",
- "gui.friends.validation.already_outgoing": "§ePetitionem amici ad %s iam misisti",
- "gui.friends.validation.already_incoming": "§e%s tibi petitionem amici iam misit",
+ "gui.friends.validation.already_friend": "§e%s§e in indice amicorum tuo iam est",
+ "gui.friends.validation.already_outgoing": "§ePetitionem amici ad %s§e iam misisti",
+ "gui.friends.validation.already_incoming": "§e%s§e tibi petitionem amici iam misit",
  "gui.friends.toast.generic_error": "§eError inopinatus evenit dum indicem amicorum tuum recentiorem facit. Deinde iterum conare.",
  "compliance.playtime.greaterThan24Hours": "§eIam diutius quam per XXIV horas ludebas",
- "compliance.playtime.hours": "§eIam per %s horas ludebas"
+ "compliance.playtime.hours": "§eIam per %s§e horas ludebas"
 }

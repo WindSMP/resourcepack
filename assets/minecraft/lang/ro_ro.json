@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eNu s-a putut efectua această acțiune. Este posibil ca acest lucru să se datoreze setărilor de confidențialitate ale contului.",
  "gui.friends.error.unavailable.message": "§eServiciul „lista de prieteni” nu este disponibil în acest moment. Te rugăm să verifici conexiunea la internet și să încerci din nou mai târziu.",
  "gui.friends.validation.cannot_add_self": "§eNu-ți poți trimite ție o cerere de prietenie",
- "gui.friends.validation.already_friend": "§e%s îți este deja prieten",
+ "gui.friends.validation.already_friend": "§e%s§e îți este deja prieten",
  "gui.friends.validation.already_outgoing": "§eDeja i-ai trimis o cerere de prietenie lui %s",
- "gui.friends.validation.already_incoming": "§e%s deja ți-a trimis o cerere de prietenie",
+ "gui.friends.validation.already_incoming": "§e%s§e deja ți-a trimis o cerere de prietenie",
  "gui.friends.toast.generic_error": "§eA apărut o eroare neașteptată în timpul actualizării listei tale de prieteni. Te rugăm să încerci din nou mai târziu.",
  "compliance.playtime.greaterThan24Hours": "§eTe joci de mai mult de 24 de ore",
- "compliance.playtime.hours": "§eTe joci de %s oră,e"
+ "compliance.playtime.hours": "§eTe joci de %s§e oră,e"
 }

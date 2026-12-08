@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§e無法執行交友操作。此情況可能源於該帳户的私隱設定。",
  "gui.friends.error.unavailable.message": "§e朋友列表服務目前無法使用。請檢查連線，並稍後再試。",
  "gui.friends.validation.cannot_add_self": "§e你無法向自己傳送交友請求",
- "gui.friends.validation.already_friend": "§e%s 原本已處於你的朋友列表中",
- "gui.friends.validation.already_outgoing": "§e你原本已向 %s 傳送交友請求",
- "gui.friends.validation.already_incoming": "§e%s 原本已向你傳送交友請求",
+ "gui.friends.validation.already_friend": "§e%s§e 原本已處於你的朋友列表中",
+ "gui.friends.validation.already_outgoing": "§e你原本已向 %s§e 傳送交友請求",
+ "gui.friends.validation.already_incoming": "§e%s§e 原本已向你傳送交友請求",
  "gui.friends.toast.generic_error": "§e更新朋友列表時發生意外錯誤，請稍後再試。",
  "compliance.playtime.greaterThan24Hours": "§e你已經遊玩超過 24 小時",
- "compliance.playtime.hours": "§e你已遊玩 %s 小時"
+ "compliance.playtime.hours": "§e你已遊玩 %s§e 小時"
 }

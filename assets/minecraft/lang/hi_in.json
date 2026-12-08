@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eयह दोस्त कार्रवाई विफल रही। यह खाते की गोपनीयता सेटिंग्स के कारण हो सकता है।",
  "gui.friends.error.unavailable.message": "§eThe Friends List service is currently unavailable. Please check your connection and try again later.",
  "gui.friends.validation.cannot_add_self": "§eआप अपने आपको दोस्ती का अनुरोध नहीं भेज सकते",
- "gui.friends.validation.already_friend": "§e%s आपकी दोस्तों की सूची में पहले से है",
- "gui.friends.validation.already_outgoing": "§eआपने %s को दोस्ती का अनुरोध पहले से ही भेज रखा है",
- "gui.friends.validation.already_incoming": "§e%s ने आपको दोस्ती का अनुरोध पहले से ही भेज रखा है",
+ "gui.friends.validation.already_friend": "§e%s§e आपकी दोस्तों की सूची में पहले से है",
+ "gui.friends.validation.already_outgoing": "§eआपने %s§e को दोस्ती का अनुरोध पहले से ही भेज रखा है",
+ "gui.friends.validation.already_incoming": "§e%s§e ने आपको दोस्ती का अनुरोध पहले से ही भेज रखा है",
  "gui.friends.toast.generic_error": "§eAn unexpected error occurred while updating your Friends List. Please try again later.",
  "compliance.playtime.greaterThan24Hours": "§eआप 24 घंटे से अधिक समय से खेल रहे हैं",
- "compliance.playtime.hours": "§eआपको खेलते हुए %s घंटे से अधिक हो चुका है"
+ "compliance.playtime.hours": "§eआपको खेलते हुए %s§e घंटे से अधिक हो चुका है"
 }

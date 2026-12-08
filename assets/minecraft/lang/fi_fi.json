@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eTämän kaveritoiminnon suorittaminen epäonnistui. Se saattaa johtua tilin yksityisyysasetuksista.",
  "gui.friends.error.unavailable.message": "§eKaverilistapalvelu ei ole tällä hetkellä saatavilla. Tarkista yhteytesi ja yritä myöhemmin uudelleen.",
  "gui.friends.validation.cannot_add_self": "§eEt voi lähettää kaveripyyntöä itsellesi",
- "gui.friends.validation.already_friend": "§e%s on jo kaverilistallasi",
+ "gui.friends.validation.already_friend": "§e%s§e on jo kaverilistallasi",
  "gui.friends.validation.already_outgoing": "§eOlet jo lähettänyt kaveripyynnön pelaajalle %s",
- "gui.friends.validation.already_incoming": "§e%s on jo lähettänyt sinulle kaveripyynnön",
+ "gui.friends.validation.already_incoming": "§e%s§e on jo lähettänyt sinulle kaveripyynnön",
  "gui.friends.toast.generic_error": "§eKaverilistan päivittämisessä tapahtui odottamaton virhe. Yritä myöhemmin uudelleen.",
  "compliance.playtime.greaterThan24Hours": "§eOlet pelannut yli 24 tuntia",
- "compliance.playtime.hours": "§eOlet pelannut %s tuntia"
+ "compliance.playtime.hours": "§eOlet pelannut %s§e tuntia"
 }

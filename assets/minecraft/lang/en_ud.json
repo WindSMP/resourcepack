@@ -10,7 +10,7 @@
  "narrator.toast.disabled": "§epǝꞁqɐsᴉᗡ ɹoʇɐɹɹɐN",
  "narrator.toast.enabled": "§epǝꞁqɐuƎ ɹoʇɐɹɹɐN",
  "resourcePack.load_fail": "§epǝꞁᴉɐɟ pɐoꞁǝɹ ǝɔɹnosǝᴚ",
- "selectWorld.edit.backupCreated": "§e%s :dn pǝʞɔɐᗺ",
+ "selectWorld.edit.backupCreated": "§e%s§e :dn pǝʞɔɐᗺ",
  "selectWorld.edit.backupFailed": "§epǝꞁᴉɐɟ dnʞɔɐᗺ",
  "selectWorld.access_failure": "§epꞁɹoʍ ssǝɔɔɐ oʇ pǝꞁᴉɐℲ",
  "selectWorld.delete_failure": "§epꞁɹoʍ ǝʇǝꞁǝp oʇ pǝꞁᴉɐℲ",
@@ -23,9 +23,9 @@
  "gui.friends.error.unavailable.message": "§e˙ɹǝʇɐꞁ uᴉɐᵷɐ ʎɹʇ puɐ uoᴉʇɔǝuuoɔ ɹnoʎ ʞɔǝɥɔ ǝsɐǝꞁԀ ˙ǝꞁqɐꞁᴉɐʌɐun ʎꞁʇuǝɹɹnɔ sᴉ ǝɔᴉʌɹǝs ʇsᴉꞀ spuǝᴉɹℲ ǝɥ⟘",
  "gui.friends.validation.cannot_add_self": "§eɟꞁǝsɹnoʎ oʇ ʇsǝnbǝɹ puǝᴉɹɟ ɐ puǝs ʇouuɐɔ no⅄",
  "gui.friends.validation.already_friend": "§eʇsᴉꞀ spuǝᴉɹℲ ɹnoʎ uo ʎpɐǝɹꞁɐ sᴉ %s",
- "gui.friends.validation.already_outgoing": "§e%s oʇ ʇsǝnbǝɹ puǝᴉɹɟ ɐ ʇuǝs ʎpɐǝɹꞁɐ ǝʌ,no⅄",
+ "gui.friends.validation.already_outgoing": "§e%s§e oʇ ʇsǝnbǝɹ puǝᴉɹɟ ɐ ʇuǝs ʎpɐǝɹꞁɐ ǝʌ,no⅄",
  "gui.friends.validation.already_incoming": "§eʇsǝnbǝɹ puǝᴉɹɟ ɐ noʎ ʇuǝs ʎpɐǝɹꞁɐ sɐɥ %s",
  "gui.friends.toast.generic_error": "§e˙ɹǝʇɐꞁ uᴉɐᵷɐ ʎɹʇ ǝsɐǝꞁԀ ˙ʇsᴉꞀ spuǝᴉɹℲ ɹnoʎ ᵷuᴉʇɐpdn ʇsꞁᴉɥʍ pǝɹɹnɔɔo ɹoɹɹǝ pǝʇɔǝdxǝun uⱯ",
  "compliance.playtime.greaterThan24Hours": "§esɹnoɥ ߈ᘔ uɐɥʇ ɹǝʇɐǝɹᵷ ɹoɟ ᵷuᴉʎɐꞁd uǝǝq ǝʌ,no⅄",
- "compliance.playtime.hours": "§e(s)ɹnoɥ %s ɹoɟ ᵷuᴉʎɐꞁd uǝǝq ǝʌ,no⅄"
+ "compliance.playtime.hours": "§e(s)ɹnoɥ %s§e ɹoɟ ᵷuᴉʎɐꞁd uǝǝq ǝʌ,no⅄"
 }

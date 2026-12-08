@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eNeizdevās veikt šo darbību ar draugiem. Iespējams, to neļauj konta privātuma iestatījumi.",
  "gui.friends.error.unavailable.message": "§eDraugu saraksta pakalpojums pašlaik nav pieejams. Lūdzu, pārbaudiet savienojumu un mēģiniet vēlreiz vēlāk.",
  "gui.friends.validation.cannot_add_self": "§eJūs nevarat nosūtīt draudzības uzaicinājumu pats sev",
- "gui.friends.validation.already_friend": "§e%s jau ir jūsu draugu sarakstā",
+ "gui.friends.validation.already_friend": "§e%s§e jau ir jūsu draugu sarakstā",
  "gui.friends.validation.already_outgoing": "§eJūs jau esat nosūtījis draudzības uzaicinājumu spēlētājam %s",
- "gui.friends.validation.already_incoming": "§e%s jau ir nosūtījis jums draudzības uzaicinājumu",
+ "gui.friends.validation.already_incoming": "§e%s§e jau ir nosūtījis jums draudzības uzaicinājumu",
  "gui.friends.toast.generic_error": "§eAtjauninot draugu sarakstu, radās neparedzēta kļūda. Lūdzu, mēģiniet vēlreiz vēlāk.",
  "compliance.playtime.greaterThan24Hours": "§eJūs spēlējat vairāk nekā 24 stundas",
- "compliance.playtime.hours": "§eJūs spēlējat %s stundu(as)"
+ "compliance.playtime.hours": "§eJūs spēlējat %s§e stundu(as)"
 }

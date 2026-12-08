@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eただいまのフレンドに関するアクションは失敗しました。アカウントのプライバシー設定が原因の可能性があります。",
  "gui.friends.error.unavailable.message": "§e現在、フレンドリストのサービスが利用不能になっています。接続をご確認の上再度お試しください。",
  "gui.friends.validation.cannot_add_self": "§e自分自身にフレンド申請を送ることは出来ません",
- "gui.friends.validation.already_friend": "§e%sはすでにフレンドリストに存在しています",
- "gui.friends.validation.already_outgoing": "§e%sにはすでにフレンド申請を送信しています",
- "gui.friends.validation.already_incoming": "§e%sはすでにあなたにフレンド申請を送信しています",
+ "gui.friends.validation.already_friend": "§e%s§eはすでにフレンドリストに存在しています",
+ "gui.friends.validation.already_outgoing": "§e%s§eにはすでにフレンド申請を送信しています",
+ "gui.friends.validation.already_incoming": "§e%s§eはすでにあなたにフレンド申請を送信しています",
  "gui.friends.toast.generic_error": "§eフレンドリストの更新中に予期せぬエラーが発生しました。時間をおいて再度お試しください。",
  "compliance.playtime.greaterThan24Hours": "§e24時間以上プレイしています",
- "compliance.playtime.hours": "§e%s時間プレイしています"
+ "compliance.playtime.hours": "§e%s§e時間プレイしています"
 }

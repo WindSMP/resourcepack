@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eSury, we canot proccedz because of buddyz privacy setingz.",
  "gui.friends.error.unavailable.message": "§eBuddiez service canut be usingd rn. Chek ur wifi!!!!!!!!!!!!!!!!",
  "gui.friends.validation.cannot_add_self": "§eur alredy ur own friend",
- "gui.friends.validation.already_friend": "§e%s is already ur Buddiez",
+ "gui.friends.validation.already_friend": "§e%s§e is already ur Buddiez",
  "gui.friends.validation.already_outgoing": "§eU hav alr sent a buddiez rekwest 2 %s",
- "gui.friends.validation.already_incoming": "§e%s alr sent u a buddiez rekwest",
+ "gui.friends.validation.already_incoming": "§e%s§e alr sent u a buddiez rekwest",
  "gui.friends.toast.generic_error": "§eAn unekzpectd error ocurd while updatin ur buddiez list. plzz try again l8r.",
  "compliance.playtime.greaterThan24Hours": "§eU was playin for moar dan 24 hourz",
- "compliance.playtime.hours": "§eYu haz bin pleyin fur %s aur(s)"
+ "compliance.playtime.hours": "§eYu haz bin pleyin fur %s§e aur(s)"
 }

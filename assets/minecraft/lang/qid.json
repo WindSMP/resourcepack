@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eGagal melakoekan aksi perkawanan ini. Ini moengkin disebabkan oleh penjetelan privasi akoen.",
  "gui.friends.error.unavailable.message": "§eLajanan daftar kawan sedang tidak tersedia sa'at ini. Periksa samboengan toean dan tjoba lagi nanti.",
  "gui.friends.validation.cannot_add_self": "§eToean tidak bisa mengirim permintaän perkawanan ke-diri sendiri",
- "gui.friends.validation.already_friend": "§e%s soedah ada pada daftar kawan toean",
+ "gui.friends.validation.already_friend": "§e%s§e soedah ada pada daftar kawan toean",
  "gui.friends.validation.already_outgoing": "§eToean soedah mengirim permintaän perkawanan kepada %s",
- "gui.friends.validation.already_incoming": "§e%s soedah mengirim permintaän perkawanan kepada toean",
+ "gui.friends.validation.already_incoming": "§e%s§e soedah mengirim permintaän perkawanan kepada toean",
  "gui.friends.toast.generic_error": "§eTerdjadi kesalahan ta' terdoega sa'at memperbaharoei daftar kawan toean. Mohon tjoba lagi nanti.",
  "compliance.playtime.greaterThan24Hours": "§eToean telah bermaïn lebih dari 24 djam",
- "compliance.playtime.hours": "§eToean telah bermaïn selama %s djam"
+ "compliance.playtime.hours": "§eToean telah bermaïn selama %s§e djam"
 }

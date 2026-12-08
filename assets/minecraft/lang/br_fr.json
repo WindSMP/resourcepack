@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eN'haller ket ober kement-mañ. Abalamour da arventennoù buhez prevez ar gont eo marteze.",
  "gui.friends.error.unavailable.message": "§eN'haller ket kaout roll ar vignoned evit ar mare. Gwiriit ez oc'h kennasket ouzh ar rouedad ha klaskit en-dro.",
  "gui.friends.validation.cannot_add_self": "§eNe c'hallit ket kas goulenn mignoniezh deoc'h hoc'h-unan",
- "gui.friends.validation.already_friend": "§e%s eo ho mignon(ez) dija",
- "gui.friends.validation.already_outgoing": "§eKaset ho peus ur goulenn mignoniezh da %s dija",
- "gui.friends.validation.already_incoming": "§e%s en/he deus kaset ur goulenn mignoniezh deoc'h dija",
+ "gui.friends.validation.already_friend": "§e%s§e eo ho mignon(ez) dija",
+ "gui.friends.validation.already_outgoing": "§eKaset ho peus ur goulenn mignoniezh da %s§e dija",
+ "gui.friends.validation.already_incoming": "§e%s§e en/he deus kaset ur goulenn mignoniezh deoc'h dija",
  "gui.friends.toast.generic_error": "§eUr fazi dic'hortoz zo bet en ur hizivaat roll ho mignoned. Klaskit adarre diwezhatoc'h.",
  "compliance.playtime.greaterThan24Hours": "§eEmaoc'h o c'hoari abaoe ouzhpenn 24 eur",
- "compliance.playtime.hours": "§eEmaoc'h o c'hoari abaoe %s eurvezh"
+ "compliance.playtime.hours": "§eEmaoc'h o c'hoari abaoe %s§e eurvezh"
 }

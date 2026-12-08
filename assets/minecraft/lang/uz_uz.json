@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eDöstlar bilan boğliq uşbu amalni bajarib bölmadi. Bunga akkaunt maxfiylik sozlamalari sabab bölişi mumkin.",
  "gui.friends.error.unavailable.message": "§eDöstlar röyxati xizmati hozirça işlamayapti. Internet aloqasini tekşiring va keyinroq qayta urinib köring.",
  "gui.friends.validation.cannot_add_self": "§eÖz özingizga döstlik sörovini yubora olmaysiz",
- "gui.friends.validation.already_friend": "§e%s allaqaçon döstlaringiz röyxatida",
- "gui.friends.validation.already_outgoing": "§eSiz %s'ga allaqaçon döstlik sörovini yuborgansiz",
- "gui.friends.validation.already_incoming": "§e%s sizga allaqaçon döstlik sörovini yuborgan",
+ "gui.friends.validation.already_friend": "§e%s§e allaqaçon döstlaringiz röyxatida",
+ "gui.friends.validation.already_outgoing": "§eSiz %s§e'ga allaqaçon döstlik sörovini yuborgansiz",
+ "gui.friends.validation.already_incoming": "§e%s§e sizga allaqaçon döstlik sörovini yuborgan",
  "gui.friends.toast.generic_error": "§eDöstlar röyxatini yangilaşda kutilmagan xatolik yuz berdi. Keyinroq qayta urinib köring.",
  "compliance.playtime.greaterThan24Hours": "§eSiz 24 soatdan oşiq öynadingiz",
- "compliance.playtime.hours": "§eSiz %s soat öynadingiz"
+ "compliance.playtime.hours": "§eSiz %s§e soat öynadingiz"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eInvencion de fére de méme o l'amin-la. Ventiés qe ça a raport és parametrs de privezetë de son conte.",
  "gui.friends.error.unavailable.message": "§eLa rolée és amins n'ét pouint d'amain pour astoure. Aprouvéz vôtr aboutement pis assayéz don d'ertour pus tard.",
  "gui.friends.validation.cannot_add_self": "§eInvencion de v'envayer eune demande d'amin a vous-méme",
- "gui.friends.validation.already_friend": "§e%s ét deja den vôtr rolée és amins",
+ "gui.friends.validation.already_friend": "§e%s§e ét deja den vôtr rolée és amins",
  "gui.friends.validation.already_outgoing": "§eV'avéz deja envayë eune demande d'amin a %s",
- "gui.friends.validation.already_incoming": "§e%s v'a deja envayë eune demande d'amin",
+ "gui.friends.validation.already_incoming": "§e%s§e v'a deja envayë eune demande d'amin",
  "gui.friends.toast.generic_error": "§eEune bedaine pouint esperée s'erivit cant qe vôtr rolée és amins taet a s'astourer. Assayéz don d'ertour pus tard.",
  "compliance.playtime.greaterThan24Hours": "§eV'étes a jouer dempis pus de 24 oures",
- "compliance.playtime.hours": "§eV'étes a jouer dempis %s oure(s)"
+ "compliance.playtime.hours": "§eV'étes a jouer dempis %s§e oure(s)"
 }

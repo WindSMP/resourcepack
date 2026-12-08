@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eCouldn't even this friend deed. It may be owing to the reckoning's sundriness settings.",
  "gui.friends.error.unavailable.message": "§eThe Friends List theenest is anwardly unyare. Kindly look at your binding and fand again later.",
  "gui.friends.validation.cannot_add_self": "§eYou cannot send a friend ask to yourself",
- "gui.friends.validation.already_friend": "§e%s is already on your Friends List",
+ "gui.friends.validation.already_friend": "§e%s§e is already on your Friends List",
  "gui.friends.validation.already_outgoing": "§eYou've already sent a friend ask to %s",
- "gui.friends.validation.already_incoming": "§e%s has already sent you a friend ask",
+ "gui.friends.validation.already_incoming": "§e%s§e has already sent you a friend ask",
  "gui.friends.toast.generic_error": "§eAn unforedeemed dwale happened while anwardening your Friends List. Kindly fand again later.",
  "compliance.playtime.greaterThan24Hours": "§eYou've been playing for greater than 24 stounds",
- "compliance.playtime.hours": "§eYou've been playing for %s stound(s)"
+ "compliance.playtime.hours": "§eYou've been playing for %s§e stound(s)"
 }

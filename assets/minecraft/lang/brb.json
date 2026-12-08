@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eDeze vriendenactie uitvoeren mislukte. Dat kan door de privacyinstellingen van het account.",
  "gui.friends.error.unavailable.message": "§eDe vriedenlijstdienst is nu niet beschikbaar. Controleer je internetverbinding en probeer het later opnieuw.",
  "gui.friends.validation.cannot_add_self": "§eJe kunt geen vriendschapsverzoek naar jezelf sturen",
- "gui.friends.validation.already_friend": "§e%s staat al op je vriendenlijst",
- "gui.friends.validation.already_outgoing": "§eJe hebt %s al een vriendschapsverzoek gestuurd",
- "gui.friends.validation.already_incoming": "§e%s heeft jou al een vriendschapsverzoek gestuurd",
+ "gui.friends.validation.already_friend": "§e%s§e staat al op je vriendenlijst",
+ "gui.friends.validation.already_outgoing": "§eJe hebt %s§e al een vriendschapsverzoek gestuurd",
+ "gui.friends.validation.already_incoming": "§e%s§e heeft jou al een vriendschapsverzoek gestuurd",
  "gui.friends.toast.generic_error": "§eEen onverwachte fout trad op tijdens het bijwerken van je vriendenlijst. Probeer het later opnieuw.",
  "compliance.playtime.greaterThan24Hours": "§eGe bend al vor mer daan 24 uure oant speule",
- "compliance.playtime.hours": "§eGe speult al %s uure"
+ "compliance.playtime.hours": "§eGe speult al %s§e uure"
 }

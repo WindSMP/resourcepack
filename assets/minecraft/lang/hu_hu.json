@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eA baráti művelet végrehajtása nem sikerült. Ez valószínűleg a fiók adatvédelmi beállításainak tudható be.",
  "gui.friends.error.unavailable.message": "§eA Barátlista jelenleg nem elérhető. Ellenőrizd az internet-hozzáférést és próbáld újra később.",
  "gui.friends.validation.cannot_add_self": "§eNem küldhetsz saját magadnak barátkérelmet",
- "gui.friends.validation.already_friend": "§e%s már a Barátlistádon van",
- "gui.friends.validation.already_outgoing": "§eMár küldtél egy barátkérelmet %s játékosnak",
- "gui.friends.validation.already_incoming": "§e%s már küldött neked egy barátkérelmet",
+ "gui.friends.validation.already_friend": "§e%s§e már a Barátlistádon van",
+ "gui.friends.validation.already_outgoing": "§eMár küldtél egy barátkérelmet %s§e játékosnak",
+ "gui.friends.validation.already_incoming": "§e%s§e már küldött neked egy barátkérelmet",
  "gui.friends.toast.generic_error": "§eEgy nemvárt hiba történt a Barátlista frissítésekor. Próbáld újra később.",
  "compliance.playtime.greaterThan24Hours": "§eTöbb mint 24 órája játszol",
- "compliance.playtime.hours": "§e%s órája játszol"
+ "compliance.playtime.hours": "§e%s§e órája játszol"
 }

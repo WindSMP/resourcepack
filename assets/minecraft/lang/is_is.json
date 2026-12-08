@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eFailed to perform this friend action. It may be due to the account's privacy settings.",
  "gui.friends.error.unavailable.message": "§eThe Friends List service is currently unavailable. Please check your connection and try again later.",
  "gui.friends.validation.cannot_add_self": "§eÞú getur ekki sent þér vinabeiðni",
- "gui.friends.validation.already_friend": "§e%s er nú þegar á Vinalista þínum",
+ "gui.friends.validation.already_friend": "§e%s§e er nú þegar á Vinalista þínum",
  "gui.friends.validation.already_outgoing": "§eÞú hefur þegar sent vinabeiðni til %s",
- "gui.friends.validation.already_incoming": "§e%s hefur sent þér vinabeiðni áður",
+ "gui.friends.validation.already_incoming": "§e%s§e hefur sent þér vinabeiðni áður",
  "gui.friends.toast.generic_error": "§eAn unexpected error occurred while updating your Friends List. Please try again later.",
  "compliance.playtime.greaterThan24Hours": "§eÞú hefur spilað lengur en í sólarhring",
- "compliance.playtime.hours": "§eÞú hefur spilað í %s klst."
+ "compliance.playtime.hours": "§eÞú hefur spilað í %s§e klst."
 }

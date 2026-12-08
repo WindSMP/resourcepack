@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eفشل تنفيذ إجراء الصداقة هذا. قد يكون ذلك بسبب إعدادات الخصوصية للحساب.",
  "gui.friends.error.unavailable.message": "§eخدمة قائمة الأصدقاء غير متاحة حالياً. يرجى التحقق من اتصالك والمحاولة مرة أخرى لاحقاً.",
  "gui.friends.validation.cannot_add_self": "§eلا يمكنك أن ترسل طلب صداقة إلى نفسك",
- "gui.friends.validation.already_friend": "§e%s موجود في قائمة أصدقائك",
- "gui.friends.validation.already_outgoing": "§eلقد رسلت طلب صداقة إلى %s بالفعل",
- "gui.friends.validation.already_incoming": "§eرسل لك %s طلب صداقة بالفعل",
+ "gui.friends.validation.already_friend": "§e%s§e موجود في قائمة أصدقائك",
+ "gui.friends.validation.already_outgoing": "§eلقد رسلت طلب صداقة إلى %s§e بالفعل",
+ "gui.friends.validation.already_incoming": "§eرسل لك %s§e طلب صداقة بالفعل",
  "gui.friends.toast.generic_error": "§eحدث خطأ غير متوقع أثناء تحديث قائمة الأصدقاء. يرجى المحاولة مرة أخرى لاحقاً.",
  "compliance.playtime.greaterThan24Hours": "§eلقد لعبت أكثر من 24 ساعة",
- "compliance.playtime.hours": "§eلقد لعبت لـ %s س"
+ "compliance.playtime.hours": "§eلقد لعبت لـ %s§e س"
 }

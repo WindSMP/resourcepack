@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eDát ustitdoaibma ii lihkostuvvan. Sivvan dasa sáhttet leat du konto priváhtavuođa válljejumit.",
  "gui.friends.error.unavailable.message": "§eUstibatlistobálvalus ii leat dál olámuttos. Dárkkis oktavuođa ja geahččal fas maŋŋelaš.",
  "gui.friends.validation.cannot_add_self": "§eIt sáhte bivdit iežat ustibin",
- "gui.friends.validation.already_friend": "§e%s lea juo du ustitlisttus",
- "gui.friends.validation.already_outgoing": "§eLeat juo bivdán %s ustibin",
- "gui.friends.validation.already_incoming": "§e%s lea juo bivdán du ustibin",
+ "gui.friends.validation.already_friend": "§e%s§e lea juo du ustitlisttus",
+ "gui.friends.validation.already_outgoing": "§eLeat juo bivdán %s§e ustibin",
+ "gui.friends.validation.already_incoming": "§e%s§e lea juo bivdán du ustibin",
  "gui.friends.toast.generic_error": "§eŠattai vuordemeahttun meattáhus go ođasmahtii ustibatlisttu. Geahčal fas maŋŋel.",
  "compliance.playtime.greaterThan24Hours": "§eDál leat speallan eambbo go 24 diimmu",
- "compliance.playtime.hours": "§eDál leat speallan %s diimmu"
+ "compliance.playtime.hours": "§eDál leat speallan %s§e diimmu"
 }

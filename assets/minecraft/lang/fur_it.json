@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eErôr tal eseguî cheste azion. Al podarès jessi par vie des opzions di riservatece dal zuiadôr.",
  "gui.friends.error.unavailable.message": "§eThe Friends List service is currently unavailable. Please check your connection and try again later.",
  "gui.friends.validation.cannot_add_self": "§eYou cannot send a friend request to yourself",
- "gui.friends.validation.already_friend": "§e%s is already on your Friends List",
+ "gui.friends.validation.already_friend": "§e%s§e is already on your Friends List",
  "gui.friends.validation.already_outgoing": "§eYou've already sent a friend request to %s",
- "gui.friends.validation.already_incoming": "§e%s has already sent you a friend request",
+ "gui.friends.validation.already_incoming": "§e%s§e has already sent you a friend request",
  "gui.friends.toast.generic_error": "§eAn unexpected error occurred while updating your Friends List. Please try again later.",
  "compliance.playtime.greaterThan24Hours": "§eTu stâs zuiant di plui di 24 oris",
- "compliance.playtime.hours": "§eTu stâs zuiant di %s ore(is)"
+ "compliance.playtime.hours": "§eTu stâs zuiant di %s§e ore(is)"
 }

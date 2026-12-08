@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eChopolaj k'alal tspas ox li'e. K'ot nan ta pasel ta skoj li stsikel smukulal kuentae.",
  "gui.friends.error.unavailable.message": "§eMu ch-abtej li avie li servisio listae ta amikoetik. Avokoluk, k'elano me li ats'akele xchi'uk paso nixtok ta patil.",
  "gui.friends.validation.cannot_add_self": "§eMu xu' xatak aba jun sjak'el amikoilal",
- "gui.friends.validation.already_friend": "§eTe xa oy ta alista ta amikoetike li %se",
- "gui.friends.validation.already_outgoing": "§eLa atakbe xa jun sjak'el amikoilal li %se",
- "gui.friends.validation.already_incoming": "§eLa stakbot xa jun sjak'el amikoilal li %se",
+ "gui.friends.validation.already_friend": "§eTe xa oy ta alista ta amikoetike li %s§ee",
+ "gui.friends.validation.already_outgoing": "§eLa atakbe xa jun sjak'el amikoilal li %s§ee",
+ "gui.friends.validation.already_incoming": "§eLa stakbot xa jun sjak'el amikoilal li %s§ee",
  "gui.friends.toast.generic_error": "§eOy k'usi chopolaj k'alal chach'ubtas ox li aslitae ta amikoetik. Avokoluk, paso me nixtok ta patil.",
  "compliance.playtime.greaterThan24Hours": "§eLatajin k'alal mas ti 24 ora",
- "compliance.playtime.hours": "§eLatajin k'alal %s ora"
+ "compliance.playtime.hours": "§eLatajin k'alal %s§e ora"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eTúto akciu sa nepodarilo vykonať. Môže to byť spôsobené nastaveniami súkromia účtu.",
  "gui.friends.error.unavailable.message": "§eSlužba zoznam priateľov teraz nie je dostupná. Prosím skontroluj svoje pripojenie a skús to znovu neskôr.",
  "gui.friends.validation.cannot_add_self": "§eNemôžeš poslať žiadosť o priateľstvo sám sebe",
- "gui.friends.validation.already_friend": "§eHráč %s už je na tvojom zozname priateľov",
- "gui.friends.validation.already_outgoing": "§eHráčovi %s už bola odoslaná žiadosť o priateľstvo",
- "gui.friends.validation.already_incoming": "§eHráč %s ti už poslal žiadosť o priateľstvo",
+ "gui.friends.validation.already_friend": "§eHráč %s§e už je na tvojom zozname priateľov",
+ "gui.friends.validation.already_outgoing": "§eHráčovi %s§e už bola odoslaná žiadosť o priateľstvo",
+ "gui.friends.validation.already_incoming": "§eHráč %s§e ti už poslal žiadosť o priateľstvo",
  "gui.friends.toast.generic_error": "§ePri aktualizovaní tvojho zoznamu priateľov nastala neočakávaná chyba. Prosím, skús to neskôr.",
  "compliance.playtime.greaterThan24Hours": "§eHráš už dlhšie než 24 hodín",
- "compliance.playtime.hours": "§eHráš už %s hod."
+ "compliance.playtime.hours": "§eHráš už %s§e hod."
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eՉստացվեց կատարել ընկերական այս գործողությունը։ Սա կարող է լինել հաշվի գաղտնիության կարգավորումների պատճառով։",
  "gui.friends.error.unavailable.message": "§eԸնկերների ցուցակն այժմ չի աշխատում։ Ստուգեք ձեր կապը և փորձեք ավելի ուշ։",
  "gui.friends.validation.cannot_add_self": "§eԴուք չեք կարող ինքներդ ձեզ ուղարկել ընկերանալու հայտ",
- "gui.friends.validation.already_friend": "§e%s-ն արդեն ձեր ընկերների ցանկում է",
- "gui.friends.validation.already_outgoing": "§eԴուք արդեն %s-ին ուղարկել եք ընկերանալու հայտ",
- "gui.friends.validation.already_incoming": "§e%s-ն արդեն ձեզ ուղարկել է ընկերանալու հայտ",
+ "gui.friends.validation.already_friend": "§e%s§e-ն արդեն ձեր ընկերների ցանկում է",
+ "gui.friends.validation.already_outgoing": "§eԴուք արդեն %s§e-ին ուղարկել եք ընկերանալու հայտ",
+ "gui.friends.validation.already_incoming": "§e%s§e-ն արդեն ձեզ ուղարկել է ընկերանալու հայտ",
  "gui.friends.toast.generic_error": "§eՁեր ընկերների ցուցակը թարմացնելուց պատահեց անհայտ սխալ։ Փորձեք կրկին ավելի ուշ։",
  "compliance.playtime.greaterThan24Hours": "§eԴուք խաղում եք ավելի քան 24 ժամ",
- "compliance.playtime.hours": "§eԴուք խաղում եք ավելի քան %s ժամ։"
+ "compliance.playtime.hours": "§eԴուք խաղում եք ավելի քան %s§e ժամ։"
 }

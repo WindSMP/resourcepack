@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eNo s’ha pogut completar esta acció. Pot ser a causa de la configuració de privacitat del compte.",
  "gui.friends.error.unavailable.message": "§eEl servei de la llista d’amics no està disponible actualment. Comprova la connexió i torna-ho a intentar més tard.",
  "gui.friends.validation.cannot_add_self": "§eNo pots enviar-te una sol·licitud d'amistat a tu mateix",
- "gui.friends.validation.already_friend": "§e%s ja està en la teua llista d'amics",
+ "gui.friends.validation.already_friend": "§e%s§e ja està en la teua llista d'amics",
  "gui.friends.validation.already_outgoing": "§eJa li has enviat una sol·licitud d'amistat a %s",
- "gui.friends.validation.already_incoming": "§e%s ja t'ha enviat una sol·licitud d'amistat",
+ "gui.friends.validation.already_incoming": "§e%s§e ja t'ha enviat una sol·licitud d'amistat",
  "gui.friends.toast.generic_error": "§eS’ha produït un error inesperat mentre s’actualitzava la teua llista d’amics. Torna-ho a intentar més tard.",
  "compliance.playtime.greaterThan24Hours": "§eHas estat jugant durant més de 24 hores",
- "compliance.playtime.hours": "§eHas estat jugant durant %s hora/(es)"
+ "compliance.playtime.hours": "§eHas estat jugant durant %s§e hora/(es)"
 }

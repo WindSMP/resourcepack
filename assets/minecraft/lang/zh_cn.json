@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§e无法执行此好友操作。这可能是账户的隐私设置导致的。",
  "gui.friends.error.unavailable.message": "§e好友列表服务当前不可用。请检查你的网络连接，稍后重试。",
  "gui.friends.validation.cannot_add_self": "§e你无法向自己发送好友请求",
- "gui.friends.validation.already_friend": "§e%s已在你的好友列表中",
- "gui.friends.validation.already_outgoing": "§e你已经向%s发送过好友请求",
- "gui.friends.validation.already_incoming": "§e%s已经向你发送了好友请求",
+ "gui.friends.validation.already_friend": "§e%s§e已在你的好友列表中",
+ "gui.friends.validation.already_outgoing": "§e你已经向%s§e发送过好友请求",
+ "gui.friends.validation.already_incoming": "§e%s§e已经向你发送了好友请求",
  "gui.friends.toast.generic_error": "§e更新好友列表时出现意外错误。请稍后再试。",
  "compliance.playtime.greaterThan24Hours": "§e你的游戏时长已超过24小时",
- "compliance.playtime.hours": "§e你的游戏时长已达%s小时"
+ "compliance.playtime.hours": "§e你的游戏时长已达%s§e小时"
 }

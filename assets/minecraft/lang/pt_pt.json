@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eNão foi possível realizar esta ação. Verifica as definições de privacidade da conta.",
  "gui.friends.error.unavailable.message": "§eA Lista de Amigos está atualmente indisponível. Verifica a ligação à internet ou tenta novamente mais tarde.",
  "gui.friends.validation.cannot_add_self": "§eNão podes enviar um pedido de amizade para ti mesmo",
- "gui.friends.validation.already_friend": "§e%s já está na tua Lista de Amigos",
+ "gui.friends.validation.already_friend": "§e%s§e já está na tua Lista de Amigos",
  "gui.friends.validation.already_outgoing": "§eJá enviaste um pedido de amizade para %s",
- "gui.friends.validation.already_incoming": "§e%s já te enviou um pedido de amizade",
+ "gui.friends.validation.already_incoming": "§e%s§e já te enviou um pedido de amizade",
  "gui.friends.toast.generic_error": "§eOcorreu um erro ao atualizar a Lista de Amigos. Tenta novamente mais tarde.",
  "compliance.playtime.greaterThan24Hours": "§eEstás a jogar há mais de 24 horas",
- "compliance.playtime.hours": "§eEstás a jogar há %s hora(s)"
+ "compliance.playtime.hours": "§eEstás a jogar há %s§e hora(s)"
 }

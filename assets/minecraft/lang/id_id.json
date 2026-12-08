@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eGagal melakukan tindakan pertemanan ini. Ini mungkin disebabkan oleh pengaturan privasi akun.",
  "gui.friends.error.unavailable.message": "§eLayanan Daftar Teman sedang tidak tersedia saat ini. Periksa sambungan Anda dan coba lagi nanti.",
  "gui.friends.validation.cannot_add_self": "§eAnda tidak dapat mengirim permintaan pertemanan ke diri sendiri",
- "gui.friends.validation.already_friend": "§e%s sudah ada pada Daftar Teman Anda",
+ "gui.friends.validation.already_friend": "§e%s§e sudah ada pada Daftar Teman Anda",
  "gui.friends.validation.already_outgoing": "§eAnda sudah mengirim permintaan pertemanan kepada %s",
- "gui.friends.validation.already_incoming": "§e%s telah mengirim Anda permintaan pertemanan",
+ "gui.friends.validation.already_incoming": "§e%s§e telah mengirim Anda permintaan pertemanan",
  "gui.friends.toast.generic_error": "§eTerjadi kesalahan tak terduga saat memperbarui Daftar Teman Anda. Mohon coba lagi nanti.",
  "compliance.playtime.greaterThan24Hours": "§eAnda telah bermain lebih dari 24 jam",
- "compliance.playtime.hours": "§eAnda telah bermain selama %s jam"
+ "compliance.playtime.hours": "§eAnda telah bermain selama %s§e jam"
 }

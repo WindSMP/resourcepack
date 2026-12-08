@@ -10,7 +10,7 @@
  "narrator.toast.disabled": "§eKõnõlõja keelet",
  "narrator.toast.enabled": "§eKõnõlõja lubat",
  "resourcePack.load_fail": "§eRessursi uuesti laadimine ebaõnnestus",
- "selectWorld.edit.backupCreated": "§e%s varundatud",
+ "selectWorld.edit.backupCreated": "§e%s§e varundatud",
  "selectWorld.edit.backupFailed": "§eVarundamine ebaõnnestus",
  "selectWorld.access_failure": "§eMaailmale ligipääsemine ebaõnnestus",
  "selectWorld.delete_failure": "§eMaailma kustutamine ebaõnnestus",
@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§eSelle sõbratoimingu teostamine ebaõnnestus. See võis juhtuda konto privaatsusseadete tõttu.",
  "gui.friends.error.unavailable.message": "§eSõbraloendi teenus on hetkel kättesaamatu. Palun kontrolli oma internetiühendust ja proovi hiljem uuesti.",
  "gui.friends.validation.cannot_add_self": "§eSa saa-aiq esiqhindäle sõbrakutsõt saata",
- "gui.friends.validation.already_friend": "§e%s om joba su sõbranimistün",
- "gui.friends.validation.already_outgoing": "§eOlõt joba mängjäle %s sõbrakutsõ saatnu",
- "gui.friends.validation.already_incoming": "§e%s om joba saatnu sullõ sõbrakutsõ",
+ "gui.friends.validation.already_friend": "§e%s§e om joba su sõbranimistün",
+ "gui.friends.validation.already_outgoing": "§eOlõt joba mängjäle %s§e sõbrakutsõ saatnu",
+ "gui.friends.validation.already_incoming": "§e%s§e om joba saatnu sullõ sõbrakutsõ",
  "gui.friends.toast.generic_error": "§eSõbraloendi uuendamisel esines ootamatu tõrge. Palun proovi hiljem uuesti.",
  "compliance.playtime.greaterThan24Hours": "§eSa olõt mängnü joba inämb ku 24 tunni",
- "compliance.playtime.hours": "§eSa olõt mängnü %s tunni"
+ "compliance.playtime.hours": "§eSa olõt mängnü %s§e tunni"
 }

@@ -22,10 +22,10 @@
  "gui.friends.error.forbidden.message": "§e이 친구 작업을 수행하는 데 실패했습니다. 계정의 개인 정보 설정 때문일 수 있습니다.",
  "gui.friends.error.unavailable.message": "§e친구 목록 서비스를 현재 사용할 수 없습니다. 연결 상태를 확인하고 나중에 다시 시도해 주세요.",
  "gui.friends.validation.cannot_add_self": "§e자기 자신에게 친구 요청을 보낼 수 없습니다",
- "gui.friends.validation.already_friend": "§e%s은(는) 이미 친구 목록에 있습니다",
- "gui.friends.validation.already_outgoing": "§e%s에게 이미 친구 요청을 보냈습니다",
- "gui.friends.validation.already_incoming": "§e%s이(가) 이미 친구 요청을 보냈습니다",
+ "gui.friends.validation.already_friend": "§e%s§e은(는) 이미 친구 목록에 있습니다",
+ "gui.friends.validation.already_outgoing": "§e%s§e에게 이미 친구 요청을 보냈습니다",
+ "gui.friends.validation.already_incoming": "§e%s§e이(가) 이미 친구 요청을 보냈습니다",
  "gui.friends.toast.generic_error": "§e친구 목록을 갱신하는 중 예상치 못한 오류가 발생했습니다. 나중에 다시 시도해 주세요.",
  "compliance.playtime.greaterThan24Hours": "§e24시간 이상 플레이했습니다",
- "compliance.playtime.hours": "§e%s시간 동안 플레이했습니다"
+ "compliance.playtime.hours": "§e%s§e시간 동안 플레이했습니다"
 }
