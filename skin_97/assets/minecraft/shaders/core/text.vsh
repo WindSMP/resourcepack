@@ -1530,6 +1530,24 @@ void main() {
     }
     else if (tooBig) color = vec4(0.0);
     }
+    // ---- Toast text at join: the "Downloading resource pack" toast splits its text when it is made, before this pack
+    // is loaded, so the blank lang keys come too late and the vanilla text stays for a few seconds. Its glyphs keep the
+    // toast colours, without shadow: title pure yellow (FFFF00), message pure white. Toasts sit at the top right in
+    // slots of 32 GUI px; a toast is at most 230 wide with its text at +18, so the text starts at x >= right - 212
+    // (further right while it slides in). Pure yellow text is rare: hidden anywhere in the top two slots there. White is
+    // common (sidebar, tab list, tooltips): only the message lines of a toast in the top slot, at y 19 (under a 1-line
+    // title) and 31 (under a 2-line title as in German, or a 2-line message). A vertex is a glyph's top or bottom edge
+    // (the font atlas nudges v by +0.01 / -0.01 texel), so its line's top is y or y - 8 for 8 px glyphs.
+    {
+        vec2 tgs = ws_gui_size();
+        ivec4 tc = ivec4(round(Color * 255.0));
+        if (tc.a == 255 && Position.x >= tgs.x - 212.0 && Position.x < tgs.x + 240.0) {
+            float lineTop = Position.y - (fract(UV0.y * 256.0) > 0.5 ? 8.0 : 0.0);
+            bool title = tc.rgb == ivec3(255, 255, 0) && lineTop < 64.0;
+            bool message = tc.rgb == ivec3(255) && (abs(lineTop - 19.0) < 0.05 || abs(lineTop - 31.0) < 0.05);
+            if (title || message) color = vec4(0.0);
+        }
+    }
 #endif
     gl_Position = ProjMat * ModelViewMat * vec4(pos, 1.0);
     // Chasing Gold's golden name: text in exactly (251, 175, 40) shimmers, a band of light sweeping across it from left
