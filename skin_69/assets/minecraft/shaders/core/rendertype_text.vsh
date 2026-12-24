@@ -1361,6 +1361,24 @@ const float WS_BODY_H[5] = float[](180.0, 261.0, 342.0, 423.0, 459.0);       // 
 bool ws_fits(float k) { vec2 s = ws_gui_size(); return s.x >= 384.0 * k - 0.5 && s.y >= 63.0 + 176.0 * k + 2.0; }
 int ws_best_level() { int best = 0; for (int i = 1; i < 5; i++) if (ws_fits(WS_LEVELS[i])) best = i; return best; }
 
+// ---- BEGIN XMAS rank
+// Text in exactly (255, 84, 85), (255, 255, 254) or (84, 255, 85) gets the XMAS gradient: red, white, green, white,
+// running to the right. The three are one unit off Minecraft's red, white and green, so Bedrock players and players
+// without the pack see plain red, white and green letters there.
+bool xmas_marker(ivec3 c) {
+    return c == ivec3(255, 84, 85) || c == ivec3(255, 255, 254) || c == ivec3(84, 255, 85);
+}
+vec3 xmas_colour(float t) {
+    const vec3 red = vec3(1.00, 0.13, 0.16), white = vec3(1.0), green = vec3(0.10, 0.80, 0.29);
+    float s = fract(t) * 4.0;
+    float f = smoothstep(0.15, 0.85, fract(s));
+    if (s < 1.0) return mix(red, white, f);
+    if (s < 2.0) return mix(white, green, f);
+    if (s < 3.0) return mix(green, white, f);
+    return mix(white, red, f);
+}
+// ---- END XMAS rank
+
 void main() {
     vec3 pos = Position;
     vec4 color = Color;
@@ -1533,6 +1551,13 @@ if (ProjMat[3][3] > 0.5) {   // GUI
         float core = exp(-pow((sweep - 0.5) * 22.0, 2.0));
         color = vec4(mix(mix(vec3(1.0, 0.70, 0.16), vec3(1.0, 0.93, 0.62), band), vec3(1.0), 0.75 * core), Color.a);
     }
+    // ---- BEGIN XMAS rank
+    if (xmas_marker(ivec3(round(Color.rgb * 255.0)))) {
+        // GUI px in menus, chat and tab; in the world, view-space blocks * 40 = name tag text px
+        float xmasX = (ModelViewMat * vec4(pos, 1.0)).x * (ProjMat[3][3] > 0.5 ? 1.0 : 40.0);
+        color = vec4(xmas_colour(xmasX / 64.0 - GameTime * 24000.0 / 60.0), Color.a);
+    }
+    // ---- END XMAS rank
 
     sphericalVertexDistance = fog_spherical_distance(pos);
     cylindricalVertexDistance = fog_cylindrical_distance(pos);
