@@ -1,0 +1,20 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "windsmp:font/scoreboard/xmas_banner.png",
+      "height": 13,
+      "ascent": 10,
+      "chars": [
+        "*"
+      ]
+    },
+    {
+      "type": "space",
+      "advances": {
+        " ": -2,
+        "\u00a0": -103
+      }
+    }
+  ]
+}
